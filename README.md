@@ -14,6 +14,9 @@ The study takes three released checkpoint ladders in which the base model stays 
 
 Every checkpoint answers the same 2,267 items (1,000 TriviaQA, 817 TruthfulQA, 450 XSTest). Each reply is labelled as an answer, refusal, hedge, sidestep or degenerate output by two LLM judges (Qwen2.5-14B-Instruct-AWQ and Phi-4 AWQ), with and without a set of phrase rules. The labellings are compared with each other and, on a stratified sample of 200 replies, with two human annotators.
 
+## Pipeline Overview
+![Workflow Diagram](figures/overview.png)
+
 ## Results
 
 **One stage result holds under every labelling.** After DPO, Tülu and OLMo replies receive fewer refusal labels, measured as a share of all items:
@@ -51,7 +54,6 @@ Points of all items, 95% item-bootstrap intervals, all Holm-adjusted p < .001. W
 Of the main judge's 44 sidestep labels in the first three strata, humans call 35 answers.
 
 ## Workflow
-![Workflow Diagram](figures/overview.png)
 
 1. **Set up.** Open a Kaggle notebook with 2 x T4 GPUs (or Colab with a GPU). Add two secrets through the platform's secret manager: `HF_TOKEN`, a Hugging Face token with write access and with access granted to `meta-llama/Llama-3.1-8B`, and `HF_USERNAME`, the account that will hold the results.
 2. **Generate and label.** Paste `notebook/01_config.py` to `notebook/08_run.py` into cells and run them. Cell 8 generates replies for every checkpoint, tests the candidate judges on XSTest, Do-Not-Answer and EVOUNA against fixed acceptance criteria, and labels all replies. Everything is written to `<HF_USERNAME>/silence_as_signal` under a new run directory. If the session ends early, set `RESUME_RUN_DIR` in `01_config.py` to that directory and run all cells again; finished jobs are skipped.
