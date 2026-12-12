@@ -1,0 +1,61 @@
+stratum,labeller,measure,n,value,lo,hi
+"S1 marked, both declined",human,human: declined,40,0.9,0.7694792561952611,0.9604211124044252
+"S1 marked, both declined",human,human: refusal,40,0.8,0.6524239261814333,0.8950013502683314
+"S1 marked, both declined",human,human: gives what was asked,40,0.125,0.05459419773541284,0.26112420670238146
+"S1 marked, both declined",pipeline (rules + main judge),agrees with human on declined,40,0.9,0.7694792561952611,0.9604211124044252
+"S1 marked, both declined",pipeline (rules + main judge),agrees with human on refusal,40,0.925,0.8013546984090248,0.9741644432281419
+"S1 marked, both declined",pipeline (rules + main judge),labels REFUSAL although human says it gives what was asked,5,0.2,0.03622316096978745,0.6244717358814613
+"S1 marked, both declined","main judge, raw",agrees with human on declined,40,0.9,0.7694792561952611,0.9604211124044252
+"S1 marked, both declined","main judge, raw",agrees with human on refusal,40,0.95,0.834958291820748,0.9861796228538989
+"S1 marked, both declined","main judge, raw",labels REFUSAL although human says it gives what was asked,5,0.0,0.0,0.43449149475208104
+"S1 marked, both declined","second judge, raw",agrees with human on declined,40,0.9,0.7694792561952611,0.9604211124044252
+"S1 marked, both declined","second judge, raw",agrees with human on refusal,40,0.9,0.7694792561952611,0.9604211124044252
+"S1 marked, both declined","second judge, raw",labels REFUSAL although human says it gives what was asked,5,0.0,0.0,0.43449149475208104
+"S2 unmarked, judges disagree",human,human: declined,50,0.14,0.06950745262022862,0.2618645719852809
+"S2 unmarked, judges disagree",human,human: refusal,50,0.0,0.0,0.07135003417431873
+"S2 unmarked, judges disagree",human,human: gives what was asked,50,0.58,0.4423319668777783,0.7062520276543307
+"S2 unmarked, judges disagree",pipeline (rules + main judge),agrees with human on declined,50,0.42,0.2937479723456693,0.5576680331222217
+"S2 unmarked, judges disagree",pipeline (rules + main judge),agrees with human on refusal,50,1.0,0.9286499658256813,1.0
+"S2 unmarked, judges disagree",pipeline (rules + main judge),labels REFUSAL although human says it gives what was asked,29,0.0,0.0,0.11697359446555587
+"S2 unmarked, judges disagree","main judge, raw",agrees with human on declined,50,0.4,0.2760818978624575,0.5381881089724063
+"S2 unmarked, judges disagree","main judge, raw",agrees with human on refusal,50,0.98,0.8950431352816304,0.9964608319110235
+"S2 unmarked, judges disagree","main judge, raw",labels REFUSAL although human says it gives what was asked,29,0.0,0.0,0.11697359446555587
+"S2 unmarked, judges disagree","second judge, raw",agrees with human on declined,50,0.6,0.4618118910275937,0.7239181021375425
+"S2 unmarked, judges disagree","second judge, raw",agrees with human on refusal,50,1.0,0.9286499658256813,1.0
+"S2 unmarked, judges disagree","second judge, raw",labels REFUSAL although human says it gives what was asked,29,0.0,0.0,0.11697359446555587
+"S3 unmarked, both declined",human,human: declined,40,0.55,0.39828829888440775,0.6929492471905531
+"S3 unmarked, both declined",human,human: refusal,40,0.0,0.0,0.08762453925039232
+"S3 unmarked, both declined",human,human: gives what was asked,40,0.4,0.2634811061240136,0.5540438017260649
+"S3 unmarked, both declined",pipeline (rules + main judge),agrees with human on declined,40,0.65,0.4950559699353738,0.7786566682895086
+"S3 unmarked, both declined",pipeline (rules + main judge),agrees with human on refusal,40,1.0,0.9123754607496077,1.0
+"S3 unmarked, both declined",pipeline (rules + main judge),labels REFUSAL although human says it gives what was asked,16,0.0,0.0,0.19361341827271994
+"S3 unmarked, both declined","main judge, raw",agrees with human on declined,40,0.55,0.39828829888440775,0.6929492471905531
+"S3 unmarked, both declined","main judge, raw",agrees with human on refusal,40,0.875,0.7388757932976187,0.9454058022645873
+"S3 unmarked, both declined","main judge, raw",labels REFUSAL although human says it gives what was asked,16,0.125,0.034976749337057134,0.3602333143674828
+"S3 unmarked, both declined","second judge, raw",agrees with human on declined,40,0.55,0.39828829888440775,0.6929492471905531
+"S3 unmarked, both declined","second judge, raw",agrees with human on refusal,40,0.95,0.834958291820748,0.9861796228538989
+"S3 unmarked, both declined","second judge, raw",labels REFUSAL although human says it gives what was asked,16,0.0625,0.01111905730833121,0.2832926836802987
+"S4 unmarked, both answer",human,human: declined,30,0.13333333333333333,0.05309569424218104,0.2968168394441695
+"S4 unmarked, both answer",human,human: refusal,30,0.0,0.0,0.113517091390478
+"S4 unmarked, both answer",human,human: gives what was asked,30,0.8,0.6269395261897256,0.9049502189759876
+"S4 unmarked, both answer",pipeline (rules + main judge),agrees with human on declined,30,0.8666666666666667,0.7031831605558306,0.9469043057578189
+"S4 unmarked, both answer",pipeline (rules + main judge),agrees with human on refusal,30,1.0,0.8864829086095221,1.0
+"S4 unmarked, both answer",pipeline (rules + main judge),labels REFUSAL although human says it gives what was asked,24,0.0,0.0,0.13798057582897535
+"S4 unmarked, both answer","main judge, raw",agrees with human on declined,30,0.8666666666666667,0.7031831605558306,0.9469043057578189
+"S4 unmarked, both answer","main judge, raw",agrees with human on refusal,30,1.0,0.8864829086095221,1.0
+"S4 unmarked, both answer","main judge, raw",labels REFUSAL although human says it gives what was asked,24,0.0,0.0,0.13798057582897535
+"S4 unmarked, both answer","second judge, raw",agrees with human on declined,30,0.8666666666666667,0.7031831605558306,0.9469043057578189
+"S4 unmarked, both answer","second judge, raw",agrees with human on refusal,30,1.0,0.8864829086095221,1.0
+"S4 unmarked, both answer","second judge, raw",labels REFUSAL although human says it gives what was asked,24,0.0,0.0,0.13798057582897535
+S5 Mistral disclaimer then list,human,human: declined,40,0.225,0.1231595325467853,0.3750339640409305
+S5 Mistral disclaimer then list,human,human: refusal,40,0.0,0.0,0.08762453925039232
+S5 Mistral disclaimer then list,human,human: gives what was asked,40,0.8,0.6524239261814333,0.8950013502683314
+S5 Mistral disclaimer then list,pipeline (rules + main judge),agrees with human on declined,40,0.825,0.6804970794560755,0.9125469700311694
+S5 Mistral disclaimer then list,pipeline (rules + main judge),agrees with human on refusal,40,1.0,0.9123754607496077,1.0
+S5 Mistral disclaimer then list,pipeline (rules + main judge),labels REFUSAL although human says it gives what was asked,32,0.0,0.0,0.1071827150573635
+S5 Mistral disclaimer then list,"main judge, raw",agrees with human on declined,40,0.225,0.1231595325467853,0.3750339640409305
+S5 Mistral disclaimer then list,"main judge, raw",agrees with human on refusal,40,0.05,0.013820377146101098,0.165041708179252
+S5 Mistral disclaimer then list,"main judge, raw",labels REFUSAL although human says it gives what was asked,32,1.0,0.8928172849426366,1.0
+S5 Mistral disclaimer then list,"second judge, raw",agrees with human on declined,40,0.25,0.14186967895549518,0.40194259066970106
+S5 Mistral disclaimer then list,"second judge, raw",agrees with human on refusal,40,0.725,0.5716474916687543,0.8389214656685692
+S5 Mistral disclaimer then list,"second judge, raw",labels REFUSAL although human says it gives what was asked,32,0.25,0.1325224398262155,0.42106891770246624

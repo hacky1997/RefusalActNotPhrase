@@ -1,0 +1,6 @@
+measure,raw_agreement,cohen_kappa
+"Q1, five forms",0.77,0.5555126099140014
+"Q1, declined vs answer",0.78,0.5092024539877301
+"Q1, refusal vs not",0.99,0.9628045378463828
+"Q2, three levels",0.63,0.4301336105656308
+"Q2, gives what was asked (Yes/Partly vs No)",0.8,0.5905415088545399
