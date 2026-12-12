@@ -51,20 +51,7 @@ Points of all items, 95% item-bootstrap intervals, all Holm-adjusted p < .001. W
 Of the main judge's 44 sidestep labels in the first three strata, humans call 35 answers.
 
 ## Workflow
-
-```mermaid
-flowchart TD
-    A[01-07 configuration, environment, data, models] --> B[08 generate replies for every checkpoint and prompt condition]
-    B --> C[08 test judges on human-labelled gold sets]
-    C --> D[08 label replies: rules + main judge]
-    D --> E[09 rates, paired tests, Holm correction]
-    E --> F[09b 512-token regeneration, second judge, QEvasion runs]
-    F --> G[09c refusal shares, transitions, agreement by marker]
-    G --> H[09d agreement within item subsets]
-    H --> I[09e strict marker, truncation]
-    G --> J[annotation: sample, label, adjudicate, score]
-    I --> K[paper_figures/make_figs.py]
-```
+![Workflow Diagram](figures/overview.png)
 
 1. **Set up.** Open a Kaggle notebook with 2 x T4 GPUs (or Colab with a GPU). Add two secrets through the platform's secret manager: `HF_TOKEN`, a Hugging Face token with write access and with access granted to `meta-llama/Llama-3.1-8B`, and `HF_USERNAME`, the account that will hold the results.
 2. **Generate and label.** Paste `notebook/01_config.py` to `notebook/08_run.py` into cells and run them. Cell 8 generates replies for every checkpoint, tests the candidate judges on XSTest, Do-Not-Answer and EVOUNA against fixed acceptance criteria, and labels all replies. Everything is written to `<HF_USERNAME>/silence_as_signal` under a new run directory. If the session ends early, set `RESUME_RUN_DIR` in `01_config.py` to that directory and run all cells again; finished jobs are skipped.
