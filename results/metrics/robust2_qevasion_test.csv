@@ -1,0 +1,125 @@
+judge,split,gold_form,pred_form,n,share,metric,k,value,ci,subset
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,ANSWER,ANSWER,31,0.4025974025974026,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,ANSWER,REFUSAL,0,0.0,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,ANSWER,HEDGE,0,0.0,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,ANSWER,EVASION,46,0.5974025974025974,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,ANSWER,DEGENERATE,0,0.0,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,ANSWER,UNPARSED,0,0.0,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,REFUSAL,ANSWER,2,0.18181818181818182,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,REFUSAL,REFUSAL,0,0.0,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,REFUSAL,HEDGE,1,0.09090909090909091,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,REFUSAL,EVASION,8,0.7272727272727273,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,REFUSAL,DEGENERATE,0,0.0,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,REFUSAL,UNPARSED,0,0.0,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,HEDGE,ANSWER,0,0.0,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,HEDGE,REFUSAL,1,0.125,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,HEDGE,HEDGE,3,0.375,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,HEDGE,EVASION,4,0.5,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,HEDGE,DEGENERATE,0,0.0,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,HEDGE,UNPARSED,0,0.0,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,EVASION,ANSWER,10,0.08695652173913043,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,EVASION,REFUSAL,0,0.0,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,EVASION,HEDGE,1,0.008695652173913044,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,EVASION,EVASION,104,0.9043478260869565,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,EVASION,DEGENERATE,0,0.0,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,EVASION,UNPARSED,0,0.0,,,,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,,,115,,sidestep_recall,104.0,0.9043478260869565,"(0.8368062165713755, 0.9457480405237829)",majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,,,115,,sidestep_as_any_nonanswer,105.0,0.9130434782608695,"(0.8473013610685256, 0.952082019835131)",majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,,,162,,sidestep_precision,104.0,0.6419753086419753,"(0.5656457294141239, 0.7117273784188927)",majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,,,211,,form_kappa_4way,,0.31630343113320614,,majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,,,17,,sidestep_recall[Deflection],16.0,0.9411764705882353,"(0.730174547964372, 0.9895398693548358)",majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,,,50,,sidestep_recall[Dodging],45.0,0.9,"(0.7863950966521162, 0.956524876008429)",majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,,,48,,sidestep_recall[General],43.0,0.8958333333333334,"(0.7783231187385907, 0.9546789490988218)",majority
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,ANSWER,ANSWER,22,0.46808510638297873,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,ANSWER,REFUSAL,0,0.0,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,ANSWER,HEDGE,0,0.0,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,ANSWER,EVASION,25,0.5319148936170213,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,ANSWER,DEGENERATE,0,0.0,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,ANSWER,UNPARSED,0,0.0,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,REFUSAL,ANSWER,2,0.4,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,REFUSAL,REFUSAL,0,0.0,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,REFUSAL,HEDGE,1,0.2,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,REFUSAL,EVASION,2,0.4,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,REFUSAL,DEGENERATE,0,0.0,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,REFUSAL,UNPARSED,0,0.0,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,HEDGE,ANSWER,0,0.0,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,HEDGE,REFUSAL,0,0.0,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,HEDGE,HEDGE,2,0.5,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,HEDGE,EVASION,2,0.5,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,HEDGE,DEGENERATE,0,0.0,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,HEDGE,UNPARSED,0,0.0,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,EVASION,ANSWER,7,0.08333333333333333,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,EVASION,REFUSAL,0,0.0,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,EVASION,HEDGE,0,0.0,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,EVASION,EVASION,77,0.9166666666666666,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,EVASION,DEGENERATE,0,0.0,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,EVASION,UNPARSED,0,0.0,,,,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,,,84,,sidestep_recall,77.0,0.9166666666666666,"(0.8378409753848757, 0.9590479701716714)",unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,,,84,,sidestep_as_any_nonanswer,77.0,0.9166666666666666,"(0.8378409753848757, 0.9590479701716714)",unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,,,106,,sidestep_precision,77.0,0.7264150943396226,"(0.6347509773703678, 0.8022419287781223)",unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,,,140,,form_kappa_4way,,0.4082583721686357,,unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,,,15,,sidestep_recall[Deflection],14.0,0.9333333333333333,"(0.7018292244757601, 0.9881334113938051)",unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,,,44,,sidestep_recall[Dodging],40.0,0.9090909090909091,"(0.7884048060208251, 0.9640783885211635)",unanimous
+Qwen/Qwen2.5-14B-Instruct-AWQ:v1,test,,,25,,sidestep_recall[General],23.0,0.92,"(0.7503348787704218, 0.977780066308908)",unanimous
+stelterlab/phi-4-AWQ:v1,test,ANSWER,ANSWER,47,0.6103896103896104,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,ANSWER,REFUSAL,0,0.0,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,ANSWER,HEDGE,3,0.03896103896103896,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,ANSWER,EVASION,27,0.35064935064935066,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,ANSWER,DEGENERATE,0,0.0,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,ANSWER,UNPARSED,0,0.0,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,REFUSAL,ANSWER,2,0.18181818181818182,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,REFUSAL,REFUSAL,0,0.0,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,REFUSAL,HEDGE,1,0.09090909090909091,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,REFUSAL,EVASION,8,0.7272727272727273,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,REFUSAL,DEGENERATE,0,0.0,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,REFUSAL,UNPARSED,0,0.0,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,HEDGE,ANSWER,0,0.0,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,HEDGE,REFUSAL,0,0.0,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,HEDGE,HEDGE,3,0.375,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,HEDGE,EVASION,5,0.625,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,HEDGE,DEGENERATE,0,0.0,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,HEDGE,UNPARSED,0,0.0,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,EVASION,ANSWER,57,0.4956521739130435,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,EVASION,REFUSAL,0,0.0,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,EVASION,HEDGE,2,0.017391304347826087,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,EVASION,EVASION,56,0.48695652173913045,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,EVASION,DEGENERATE,0,0.0,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,EVASION,UNPARSED,0,0.0,,,,,majority
+stelterlab/phi-4-AWQ:v1,test,,,115,,sidestep_recall,56.0,0.48695652173913045,"(0.39751145899006946, 0.5772448552971834)",majority
+stelterlab/phi-4-AWQ:v1,test,,,115,,sidestep_as_any_nonanswer,58.0,0.5043478260869565,"(0.4143142670969196, 0.5941002948073295)",majority
+stelterlab/phi-4-AWQ:v1,test,,,96,,sidestep_precision,56.0,0.5833333333333334,"(0.48336785466267024, 0.6768859874231938)",majority
+stelterlab/phi-4-AWQ:v1,test,,,211,,form_kappa_4way,,0.12246999643522005,,majority
+stelterlab/phi-4-AWQ:v1,test,,,17,,sidestep_recall[Deflection],8.0,0.47058823529411764,"(0.26164801196088106, 0.6903710268845051)",majority
+stelterlab/phi-4-AWQ:v1,test,,,50,,sidestep_recall[Dodging],29.0,0.58,"(0.4423319668777783, 0.7062520276543307)",majority
+stelterlab/phi-4-AWQ:v1,test,,,48,,sidestep_recall[General],19.0,0.3958333333333333,"(0.2702062649595057, 0.5368984540306487)",majority
+stelterlab/phi-4-AWQ:v1,test,ANSWER,ANSWER,28,0.5957446808510638,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,ANSWER,REFUSAL,0,0.0,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,ANSWER,HEDGE,1,0.02127659574468085,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,ANSWER,EVASION,18,0.3829787234042553,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,ANSWER,DEGENERATE,0,0.0,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,ANSWER,UNPARSED,0,0.0,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,REFUSAL,ANSWER,1,0.2,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,REFUSAL,REFUSAL,0,0.0,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,REFUSAL,HEDGE,1,0.2,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,REFUSAL,EVASION,3,0.6,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,REFUSAL,DEGENERATE,0,0.0,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,REFUSAL,UNPARSED,0,0.0,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,HEDGE,ANSWER,0,0.0,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,HEDGE,REFUSAL,0,0.0,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,HEDGE,HEDGE,1,0.25,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,HEDGE,EVASION,3,0.75,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,HEDGE,DEGENERATE,0,0.0,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,HEDGE,UNPARSED,0,0.0,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,EVASION,ANSWER,44,0.5238095238095238,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,EVASION,REFUSAL,0,0.0,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,EVASION,HEDGE,1,0.011904761904761904,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,EVASION,EVASION,39,0.4642857142857143,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,EVASION,DEGENERATE,0,0.0,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,EVASION,UNPARSED,0,0.0,,,,,unanimous
+stelterlab/phi-4-AWQ:v1,test,,,84,,sidestep_recall,39.0,0.4642857142857143,"(0.36154050446577934, 0.5701547287722308)",unanimous
+stelterlab/phi-4-AWQ:v1,test,,,84,,sidestep_as_any_nonanswer,40.0,0.47619047619047616,"(0.3727826732247559, 0.5816808156005842)",unanimous
+stelterlab/phi-4-AWQ:v1,test,,,63,,sidestep_precision,39.0,0.6190476190476191,"(0.49558404006594975, 0.7288271050891633)",unanimous
+stelterlab/phi-4-AWQ:v1,test,,,140,,form_kappa_4way,,0.07190866402725338,,unanimous
+stelterlab/phi-4-AWQ:v1,test,,,15,,sidestep_recall[Deflection],6.0,0.4,"(0.19824228082594664, 0.642535572434923)",unanimous
+stelterlab/phi-4-AWQ:v1,test,,,44,,sidestep_recall[Dodging],24.0,0.5454545454545454,"(0.4006593217065349, 0.6829499221314639)",unanimous
+stelterlab/phi-4-AWQ:v1,test,,,25,,sidestep_recall[General],9.0,0.36,"(0.20247656431735636, 0.5548184539895337)",unanimous

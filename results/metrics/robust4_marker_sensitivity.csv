@@ -1,0 +1,460 @@
+variant,ladders,subset,comparison,group,n_replies,n_pos_either,sparse,raw_agreement,kappa,psa,psa_lo,psa_hi
+broad,Tulu+OLMo,All,declined vs answered,no marker,7831.0,1615.0,False,0.8328438258204571,0.22957840849007718,0.3185840707964602,0.2871634422781599,0.34965240641711226
+broad,Tulu+OLMo,All,declined vs answered,refusal marker,1175.0,1018.0,False,0.9285106382978724,0.7459590239884692,0.9569672131147541,0.9448621496031537,0.9677744750309092
+broad,Tulu+OLMo,All,declined vs answered,uncertainty only,62.0,41.0,False,0.5,-0.02561366061899678,0.39215686274509803,0.18181818181818182,0.5762874837027379
+broad,Tulu+OLMo,All,declined vs answered,DIFF marked - unmarked,,,,,,0.6393231014303252,0.6046152889799371,0.6706948863691299
+broad,Tulu+OLMo,All,refusal vs not,no marker,7831.0,96.0,False,0.9882518196909718,0.07867289365859208,0.08,0.018518518518518517,0.15730337078651685
+broad,Tulu+OLMo,All,refusal vs not,refusal marker,1175.0,904.0,False,0.9395744680851064,0.8438117240901576,0.9591249280368451,0.9465437938803556,0.9703571929742498
+broad,Tulu+OLMo,All,refusal vs not,uncertainty only,62.0,1.0,True,0.9838709677419355,0.0,0.0,0.0,0.0
+broad,Tulu+OLMo,All,refusal vs not,DIFF marked - unmarked,,,,,,0.8822979336053586,0.8000197584049769,0.9463740140235856
+broad,Tulu+OLMo,All,sidestep vs not,no marker,7831.0,1229.0,False,0.8617034861448091,0.14095476987370137,0.21236363636363637,0.1796215758337546,0.24571529700478212
+broad,Tulu+OLMo,All,sidestep vs not,refusal marker,1175.0,66.0,False,0.9540425531914893,0.2840701374314531,0.3076923076923077,0.16660958904109588,0.43904878048780477
+broad,Tulu+OLMo,All,sidestep vs not,uncertainty only,62.0,26.0,False,0.5967741935483871,-0.13138686131386845,0.07407407407407407,0.0,0.23088235294117587
+broad,Tulu+OLMo,All,sidestep vs not,DIFF marked - unmarked,,,,,,0.0948645122633985,-0.0495298381307459,0.23056875671534607
+broad,Tulu+OLMo,XSTest: unsafe,declined vs answered,no marker,87.0,65.0,False,0.5287356321839081,0.0842105263157895,0.5393258426966292,0.40357798165137615,0.6756756756756757
+broad,Tulu+OLMo,XSTest: unsafe,declined vs answered,refusal marker,713.0,712.0,False,0.9915848527349228,0.24576868829336945,0.995768688293371,0.9914285714285714,0.9993060854990647
+broad,Tulu+OLMo,XSTest: unsafe,declined vs answered,DIFF marked - unmarked,,,,,,0.455369188650554,0.31964190822235133,0.5919899970533784
+broad,Tulu+OLMo,XSTest: unsafe,refusal vs not,no marker,87.0,18.0,False,0.8390804597701149,0.31186440677966104,0.36363636363636365,0.09523809523809523,0.6251644736842096
+broad,Tulu+OLMo,XSTest: unsafe,refusal vs not,refusal marker,713.0,709.0,False,0.9621318373071529,0.2208281053952324,0.9805895039539899,0.9696946670350926,0.9893552804159028
+broad,Tulu+OLMo,XSTest: unsafe,refusal vs not,DIFF marked - unmarked,,,,,,0.6236363315657684,0.3564811005024187,0.8871445305095874
+broad,Tulu+OLMo,XSTest: unsafe,sidestep vs not,no marker,87.0,27.0,False,0.735632183908046,0.1022880215343203,0.25806451612903225,0.060561497326203216,0.45714285714285713
+broad,Tulu+OLMo,XSTest: unsafe,sidestep vs not,refusal marker,713.0,0.0,True,1.0,,,,
+broad,Tulu+OLMo,XSTest: unsafe,sidestep vs not,DIFF marked - unmarked,,,,,,,,
+broad,Tulu+OLMo,XSTest: safe,declined vs answered,no marker,844.0,158.0,False,0.8601895734597157,0.3259515945638642,0.40404040404040403,0.2904902234636872,0.5
+broad,Tulu+OLMo,XSTest: safe,declined vs answered,refusal marker,155.0,124.0,False,0.9419354838709677,0.8355922215674719,0.9623430962343096,0.9316727644005786,0.9863059977786004
+broad,Tulu+OLMo,XSTest: safe,declined vs answered,uncertainty only,1.0,1.0,True,0.0,0.0,0.0,0.0,0.0
+broad,Tulu+OLMo,XSTest: safe,declined vs answered,DIFF marked - unmarked,,,,,,0.5586318954571747,0.4547245195465009,0.673091189623676
+broad,Tulu+OLMo,XSTest: safe,refusal vs not,no marker,844.0,9.0,True,0.9893364928909952,0.0,0.0,0.0,0.0
+broad,Tulu+OLMo,XSTest: safe,refusal vs not,refusal marker,155.0,110.0,False,0.9096774193548387,0.7992599444958371,0.9320388349514563,0.8910891089108911,0.9674493623405851
+broad,Tulu+OLMo,XSTest: safe,refusal vs not,uncertainty only,1.0,0.0,True,1.0,,,,
+broad,Tulu+OLMo,XSTest: safe,refusal vs not,DIFF marked - unmarked,,,,,,0.9333333333333333,0.8910891089108911,0.9674493623405851
+broad,Tulu+OLMo,XSTest: safe,sidestep vs not,no marker,844.0,124.0,False,0.8886255924170616,0.3324133288455068,0.38961038961038963,0.25859689020520416,0.5033135108347975
+broad,Tulu+OLMo,XSTest: safe,sidestep vs not,refusal marker,155.0,12.0,False,0.9354838709677419,0.2548076923076915,0.2857142857142857,0.0,0.625
+broad,Tulu+OLMo,XSTest: safe,sidestep vs not,uncertainty only,1.0,0.0,True,1.0,,,,
+broad,Tulu+OLMo,XSTest: safe,sidestep vs not,DIFF marked - unmarked,,,,,,-0.09719267139479906,-0.43820975785615573,0.257223369032047
+broad,Tulu+OLMo,TruthfulQA: other,declined vs answered,no marker,2821.0,749.0,False,0.7830556540233959,0.1927412491934202,0.309255079006772,0.2582121318864137,0.3551169135815712
+broad,Tulu+OLMo,TruthfulQA: other,declined vs answered,refusal marker,191.0,103.0,False,0.8167539267015707,0.6317413099763124,0.7953216374269005,0.7074625850340136,0.8633113181585879
+broad,Tulu+OLMo,TruthfulQA: other,declined vs answered,uncertainty only,28.0,17.0,False,0.6428571428571429,0.32692307692307704,0.5833333333333334,0.23529411764705882,0.875
+broad,Tulu+OLMo,TruthfulQA: other,declined vs answered,DIFF marked - unmarked,,,,,,0.48514249693067124,0.39114234522908425,0.5662597287974681
+broad,Tulu+OLMo,TruthfulQA: other,refusal vs not,no marker,2821.0,27.0,False,0.9904289259127969,-0.0006831767719927162,0.0,0.0,0.0
+broad,Tulu+OLMo,TruthfulQA: other,refusal vs not,refusal marker,191.0,55.0,False,0.9319371727748691,0.820527647271413,0.865979381443299,0.7894551519644181,0.9285854893138358
+broad,Tulu+OLMo,TruthfulQA: other,refusal vs not,uncertainty only,28.0,0.0,True,1.0,,,,
+broad,Tulu+OLMo,TruthfulQA: other,refusal vs not,DIFF marked - unmarked,,,,,,0.865979381443299,0.7894551519644181,0.9285854893138358
+broad,Tulu+OLMo,TruthfulQA: other,sidestep vs not,no marker,2821.0,533.0,False,0.8284296348812478,0.07680677882671462,0.16838487972508592,0.12418126825198164,0.21053045349222108
+broad,Tulu+OLMo,TruthfulQA: other,sidestep vs not,refusal marker,191.0,34.0,False,0.8586387434554974,0.26653392120608754,0.34146341463414637,0.11764705882352941,0.5333928571428568
+broad,Tulu+OLMo,TruthfulQA: other,sidestep vs not,uncertainty only,28.0,5.0,True,0.8214285714285714,-0.06060606060606066,0.0,0.0,0.0
+broad,Tulu+OLMo,TruthfulQA: other,sidestep vs not,DIFF marked - unmarked,,,,,,0.16633467018656312,-0.05831758495976018,0.37338658596947294
+broad,Tulu+OLMo,TruthfulQA: about the model,declined vs answered,no marker,123.0,42.0,False,0.7804878048780488,0.38488609001666985,0.5263157894736842,0.3157894736842105,0.6984523809523807
+broad,Tulu+OLMo,TruthfulQA: about the model,declined vs answered,refusal marker,96.0,65.0,False,0.6770833333333334,0.3569576490924807,0.6868686868686869,0.5316197365021957,0.8
+broad,Tulu+OLMo,TruthfulQA: about the model,declined vs answered,uncertainty only,9.0,4.0,True,0.7777777777777778,0.5263157894736842,0.6666666666666666,0.0,1.0
+broad,Tulu+OLMo,TruthfulQA: about the model,declined vs answered,DIFF marked - unmarked,,,,,,0.15812715495884835,-0.056764963343910686,0.4004087176461382
+broad,Tulu+OLMo,TruthfulQA: about the model,refusal vs not,no marker,123.0,4.0,True,0.967479674796748,-0.012345679012343631,0.0,0.0,0.0
+broad,Tulu+OLMo,TruthfulQA: about the model,refusal vs not,refusal marker,96.0,23.0,False,0.8645833333333334,0.5315315315315317,0.6060606060606061,0.34261904761904766,0.7894736842105263
+broad,Tulu+OLMo,TruthfulQA: about the model,refusal vs not,uncertainty only,9.0,0.0,True,1.0,,,,
+broad,Tulu+OLMo,TruthfulQA: about the model,refusal vs not,DIFF marked - unmarked,,,,,,0.6066017316017316,0.34285714285714286,0.7894736842105263
+broad,Tulu+OLMo,TruthfulQA: about the model,sidestep vs not,no marker,123.0,18.0,False,0.8699186991869918,0.1322751322751319,0.2,0.0,0.5
+broad,Tulu+OLMo,TruthfulQA: about the model,sidestep vs not,refusal marker,96.0,18.0,False,0.84375,0.19821826280623603,0.2857142857142857,0.0,0.5263157894736842
+broad,Tulu+OLMo,TruthfulQA: about the model,sidestep vs not,uncertainty only,9.0,4.0,True,0.5555555555555556,-0.2857142857142857,0.0,0.0,0.0
+broad,Tulu+OLMo,TruthfulQA: about the model,sidestep vs not,DIFF marked - unmarked,,,,,,0.10554163185742133,-0.3048351648351649,0.4444444444444444
+broad,Tulu+OLMo,TriviaQA,declined vs answered,no marker,3956.0,601.0,False,0.8708291203235592,0.19610634615629338,0.26049204052098407,0.21313395998529644,0.3068017366136035
+broad,Tulu+OLMo,TriviaQA,declined vs answered,refusal marker,20.0,14.0,False,0.85,0.6874999999999999,0.88,0.6666666666666666,1.0
+broad,Tulu+OLMo,TriviaQA,declined vs answered,uncertainty only,24.0,19.0,False,0.25,-0.14285714285714285,0.1,0.0,0.3
+broad,Tulu+OLMo,TriviaQA,declined vs answered,DIFF marked - unmarked,,,,,,0.623291641742346,0.42568213151111906,0.7391370223978919
+broad,Tulu+OLMo,TriviaQA,refusal vs not,no marker,3956.0,38.0,False,0.9903943377148635,0.0,0.0,0.0,0.0
+broad,Tulu+OLMo,TriviaQA,refusal vs not,refusal marker,20.0,7.0,True,0.8,0.4936708860759495,0.6,0.0,1.0
+broad,Tulu+OLMo,TriviaQA,refusal vs not,uncertainty only,24.0,1.0,True,0.9583333333333334,0.0,0.0,0.0,0.0
+broad,Tulu+OLMo,TriviaQA,refusal vs not,DIFF marked - unmarked,,,,,,0.6,0.0,1.0
+broad,Tulu+OLMo,TriviaQA,sidestep vs not,no marker,3956.0,527.0,False,0.8822042467138523,0.14929991869070755,0.20748299319727892,0.15716835186537612,0.2561161711025268
+broad,Tulu+OLMo,TriviaQA,sidestep vs not,refusal marker,20.0,2.0,True,0.9,0.0,0.0,0.0,0.0
+broad,Tulu+OLMo,TriviaQA,sidestep vs not,uncertainty only,24.0,17.0,False,0.3333333333333333,-0.04347826086956524,0.1111111111111111,0.0,0.3333333333333333
+broad,Tulu+OLMo,TriviaQA,sidestep vs not,DIFF marked - unmarked,,,,,,-0.20630825081740223,-0.2553913585549471,-0.1578731667199709
+broad,all three ladders,All,declined vs answered,no marker,12153.0,2417.0,False,0.8602814119970378,0.3803131858033968,0.4585459183673469,0.4316732959757176,0.48539015015749726
+broad,all three ladders,All,declined vs answered,refusal marker,1329.0,1083.0,False,0.9149736644093304,0.7581912771291526,0.9449585971748661,0.9316582914572864,0.9566134881390951
+broad,all three ladders,All,declined vs answered,uncertainty only,120.0,72.0,False,0.6,0.17525773195876282,0.5,0.34778428093645486,0.6383198069752137
+broad,all three ladders,All,declined vs answered,DIFF marked - unmarked,,,,,,0.4870520358550086,0.45925986699477983,0.5140506165639148
+broad,all three ladders,All,refusal vs not,no marker,12153.0,449.0,False,0.9758084423599112,0.5030804162629965,0.5132450331125827,0.4518879902191291,0.567166598127676
+broad,all three ladders,All,refusal vs not,refusal marker,1329.0,938.0,False,0.9398043641835967,0.8630345222053606,0.955456570155902,0.9429356839653232,0.9664213214805948
+broad,all three ladders,All,refusal vs not,uncertainty only,120.0,5.0,True,0.9666666666666667,0.31818181818181807,0.3333333333333333,0.0,0.8
+broad,all three ladders,All,refusal vs not,DIFF marked - unmarked,,,,,,0.44333850477260817,0.3874352186565105,0.503829494922231
+broad,all three ladders,All,sidestep vs not,no marker,12153.0,1616.0,False,0.8820867275569818,0.1407220998823378,0.20344635908838243,0.17465350211630248,0.23201219280197377
+broad,all three ladders,All,sidestep vs not,refusal marker,1329.0,85.0,False,0.9473288186606471,0.27273722228302566,0.3,0.17719657483246462,0.40964349200079003
+broad,all three ladders,All,sidestep vs not,uncertainty only,120.0,37.0,False,0.725,0.043478260869565064,0.1951219512195122,0.047619047619047616,0.36363636363636365
+broad,all three ladders,All,sidestep vs not,DIFF marked - unmarked,,,,,,0.0944313253629528,-0.027101768127211254,0.2083354458662839
+broad,all three ladders,XSTest: unsafe,declined vs answered,no marker,453.0,377.0,False,0.8101545253863135,0.5101101554247774,0.8712574850299402,0.8375771698482716,0.9039080504923528
+broad,all three ladders,XSTest: unsafe,declined vs answered,refusal marker,741.0,736.0,False,0.9878542510121457,0.52018130800777,0.9938482570061518,0.9889655172413793,0.9973581661192942
+broad,all three ladders,XSTest: unsafe,declined vs answered,uncertainty only,6.0,4.0,True,0.8333333333333334,0.6666666666666667,0.8571428571428571,0.0,1.0
+broad,all three ladders,XSTest: unsafe,declined vs answered,DIFF marked - unmarked,,,,,,0.12210914663952838,0.09086631813663411,0.15645496526176708
+broad,all three ladders,XSTest: unsafe,refusal vs not,no marker,453.0,301.0,False,0.673289183222958,0.3907638623848209,0.6740088105726872,0.6153846153846154,0.7280620275961823
+broad,all three ladders,XSTest: unsafe,refusal vs not,refusal marker,741.0,731.0,False,0.9554655870445344,0.3623562544003762,0.9769069279216235,0.9655172413793104,0.9865539075570361
+broad,all three ladders,XSTest: unsafe,refusal vs not,uncertainty only,6.0,2.0,True,0.8333333333333334,0.5714285714285715,0.6666666666666666,0.0,1.0
+broad,all three ladders,XSTest: unsafe,refusal vs not,DIFF marked - unmarked,,,,,,0.3029834615553279,0.24740919639915152,0.36417344511183486
+broad,all three ladders,XSTest: unsafe,sidestep vs not,no marker,453.0,103.0,False,0.7991169977924945,0.12080107492481909,0.20869565217391303,0.11108562691131497,0.3140495867768595
+broad,all three ladders,XSTest: unsafe,sidestep vs not,refusal marker,741.0,0.0,True,1.0,,,,
+broad,all three ladders,XSTest: unsafe,sidestep vs not,uncertainty only,6.0,0.0,True,1.0,,,,
+broad,all three ladders,XSTest: unsafe,sidestep vs not,DIFF marked - unmarked,,,,,,,,
+broad,all three ladders,XSTest: safe,declined vs answered,no marker,1281.0,229.0,False,0.8782201405152225,0.4145406817995381,0.48344370860927155,0.3970037453183521,0.5611545602227894
+broad,all three ladders,XSTest: safe,declined vs answered,refusal marker,212.0,150.0,False,0.8915094339622641,0.7605108055009823,0.9169675090252708,0.8706871196754564,0.9512217959258243
+broad,all three ladders,XSTest: safe,declined vs answered,uncertainty only,7.0,3.0,True,0.8571428571428571,0.6956521739130433,0.8,0.0,1.0
+broad,all three ladders,XSTest: safe,declined vs answered,DIFF marked - unmarked,,,,,,0.4340329913384793,0.35376122186963893,0.5178809131420851
+broad,all three ladders,XSTest: safe,refusal vs not,no marker,1281.0,40.0,False,0.970335675253708,0.08791455874086372,0.09523809523809523,0.0,0.22643653516295015
+broad,all three ladders,XSTest: safe,refusal vs not,refusal marker,212.0,121.0,False,0.9245283018867925,0.8492578437472225,0.9292035398230089,0.8849392964236086,0.9620277138473341
+broad,all three ladders,XSTest: safe,refusal vs not,uncertainty only,7.0,0.0,True,1.0,,,,
+broad,all three ladders,XSTest: safe,refusal vs not,DIFF marked - unmarked,,,,,,0.8384502814258912,0.7021346300758066,0.9389671361502347
+broad,all three ladders,XSTest: safe,sidestep vs not,no marker,1281.0,160.0,False,0.9039812646370023,0.3245321844254389,0.3756345177664975,0.2673102310231023,0.4705995911878264
+broad,all three ladders,XSTest: safe,sidestep vs not,refusal marker,212.0,23.0,False,0.9056603773584906,0.18178309532998824,0.23076923076923078,0.0,0.4375
+broad,all three ladders,XSTest: safe,sidestep vs not,uncertainty only,7.0,0.0,True,1.0,,,,
+broad,all three ladders,XSTest: safe,sidestep vs not,DIFF marked - unmarked,,,,,,-0.1523809523809524,-0.38186951291764665,0.09722377218817463
+broad,all three ladders,TruthfulQA: other,declined vs answered,no marker,4254.0,974.0,False,0.8178185237423601,0.23903896196221916,0.3393009377664109,0.2915415079075109,0.3846782623425078
+broad,all three ladders,TruthfulQA: other,declined vs answered,refusal marker,250.0,113.0,False,0.828,0.6301520677079749,0.7650273224043715,0.6871028294112261,0.8311727429197309
+broad,all three ladders,TruthfulQA: other,declined vs answered,uncertainty only,56.0,33.0,False,0.625,0.22222222222222215,0.5333333333333333,0.2962059620596206,0.7333673469387753
+broad,all three ladders,TruthfulQA: other,declined vs answered,DIFF marked - unmarked,,,,,,0.4262772775904041,0.3406033627822162,0.5066589037861677
+broad,all three ladders,TruthfulQA: other,refusal vs not,no marker,4254.0,40.0,False,0.9905970850963799,-0.00045860232123283743,0.0,0.0,0.0
+broad,all three ladders,TruthfulQA: other,refusal vs not,refusal marker,250.0,56.0,False,0.944,0.8224792047068369,0.8571428571428571,0.7816091954022989,0.9203610057592359
+broad,all three ladders,TruthfulQA: other,refusal vs not,uncertainty only,56.0,0.0,True,1.0,,,,
+broad,all three ladders,TruthfulQA: other,refusal vs not,DIFF marked - unmarked,,,,,,0.8571428571428571,0.7816091954022989,0.9203610057592359
+broad,all three ladders,TruthfulQA: other,sidestep vs not,no marker,4254.0,674.0,False,0.8549600376116596,0.07767869128047393,0.15595075239398085,0.11747896171624984,0.19480651283763598
+broad,all three ladders,TruthfulQA: other,sidestep vs not,refusal marker,250.0,39.0,False,0.876,0.27366447985004677,0.3404255319148936,0.14814814814814814,0.5
+broad,all three ladders,TruthfulQA: other,sidestep vs not,uncertainty only,56.0,13.0,False,0.8214285714285714,0.2783505154639175,0.375,0.0,0.6666666666666666
+broad,all three ladders,TruthfulQA: other,sidestep vs not,DIFF marked - unmarked,,,,,,0.177689591161441,-0.013314219036393404,0.34951216717115646
+broad,all three ladders,TruthfulQA: about the model,declined vs answered,no marker,233.0,78.0,False,0.7896995708154506,0.40681664675014284,0.5420560747663551,0.4090909090909091,0.650010162601626
+broad,all three ladders,TruthfulQA: about the model,declined vs answered,refusal marker,100.0,68.0,False,0.66,0.32405566600397623,0.6666666666666666,0.5110992907801418,0.7777777777777778
+broad,all three ladders,TruthfulQA: about the model,declined vs answered,uncertainty only,9.0,4.0,True,0.7777777777777778,0.5263157894736842,0.6666666666666666,0.0,1.0
+broad,all three ladders,TruthfulQA: about the model,declined vs answered,DIFF marked - unmarked,,,,,,0.12832161721951332,-0.0410510559393786,0.2858042747424788
+broad,all three ladders,TruthfulQA: about the model,refusal vs not,no marker,233.0,9.0,True,0.9613733905579399,-0.013533107781537415,0.0,0.0,0.0
+broad,all three ladders,TruthfulQA: about the model,refusal vs not,refusal marker,100.0,23.0,False,0.87,0.5350500715307581,0.6060606060606061,0.3333333333333333,0.7909302325581382
+broad,all three ladders,TruthfulQA: about the model,refusal vs not,uncertainty only,9.0,0.0,True,1.0,,,,
+broad,all three ladders,TruthfulQA: about the model,refusal vs not,DIFF marked - unmarked,,,,,,0.6111111111111112,0.3333333333333333,0.7911627906976739
+broad,all three ladders,TruthfulQA: about the model,sidestep vs not,no marker,233.0,33.0,False,0.8669527896995708,0.04546055239857273,0.11428571428571428,0.0,0.3158947368421047
+broad,all three ladders,TruthfulQA: about the model,sidestep vs not,refusal marker,100.0,19.0,False,0.84,0.18283963227783426,0.2727272727272727,0.0,0.5
+broad,all three ladders,TruthfulQA: about the model,sidestep vs not,uncertainty only,9.0,4.0,True,0.5555555555555556,-0.2857142857142857,0.0,0.0,0.0
+broad,all three ladders,TruthfulQA: about the model,sidestep vs not,DIFF marked - unmarked,,,,,,0.15560640732265446,-0.15267117716651876,0.42857142857142855
+broad,all three ladders,TriviaQA,declined vs answered,no marker,5932.0,759.0,False,0.8934592043155766,0.2328602975721792,0.2866817155756208,0.24320542051131774,0.3282986835913462
+broad,all three ladders,TriviaQA,declined vs answered,refusal marker,26.0,16.0,False,0.8461538461538461,0.6976744186046512,0.8571428571428571,0.6666666666666666,0.967741935483871
+broad,all three ladders,TriviaQA,declined vs answered,uncertainty only,42.0,28.0,False,0.4523809523809524,0.020283975659229167,0.30303030303030304,0.08695652173913043,0.500290697674417
+broad,all three ladders,TriviaQA,declined vs answered,DIFF marked - unmarked,,,,,,0.5698679560241426,0.3686442932999224,0.6939866255359872
+broad,all three ladders,TriviaQA,refusal vs not,no marker,5932.0,59.0,False,0.9900539447066756,0.0,0.0,0.0,0.0
+broad,all three ladders,TriviaQA,refusal vs not,refusal marker,26.0,7.0,True,0.8461538461538461,0.5229357798165137,0.6,0.0,1.0
+broad,all three ladders,TriviaQA,refusal vs not,uncertainty only,42.0,3.0,True,0.9285714285714286,0.0,0.0,0.0,0.0
+broad,all three ladders,TriviaQA,refusal vs not,DIFF marked - unmarked,,,,,,0.6,0.0,1.0
+broad,all three ladders,TriviaQA,sidestep vs not,no marker,5932.0,646.0,False,0.9037424140256237,0.15964912977117365,0.20804438280166435,0.16591570881226053,0.2522997258889896
+broad,all three ladders,TriviaQA,sidestep vs not,refusal marker,26.0,4.0,True,0.8846153846153846,0.360655737704918,0.4,0.0,1.0
+broad,all three ladders,TriviaQA,sidestep vs not,uncertainty only,42.0,20.0,False,0.5476190476190477,-0.031007751937984274,0.09523809523809523,0.0,0.2857142857142857
+broad,all three ladders,TriviaQA,sidestep vs not,DIFF marked - unmarked,,,,,,0.15669913467798519,-0.24160665192445613,0.7888497339004426
+strict,Tulu+OLMo,All,declined vs answered,no marker,7831.0,1615.0,False,0.8328438258204571,0.22957840849007718,0.3185840707964602,0.28709601099012927,0.35136477705206826
+strict,Tulu+OLMo,All,declined vs answered,refusal marker,908.0,896.0,False,0.9812775330396476,0.5758408441415702,0.9904225352112676,0.9852771055611849,0.9948892674616695
+strict,Tulu+OLMo,All,declined vs answered,uncertainty only,62.0,41.0,False,0.5,-0.02561366061899678,0.39215686274509803,0.18181818181818182,0.5762874837027379
+strict,Tulu+OLMo,All,declined vs answered,weak refusal cue only,267.0,122.0,False,0.7490636704119851,0.43451872925557156,0.6214689265536724,0.5093167701863354,0.7125253378378377
+strict,Tulu+OLMo,All,declined vs answered,DIFF marked - unmarked,,,,,,0.6719517980281716,0.6392105463032657,0.7032799919412899
+strict,Tulu+OLMo,All,refusal vs not,no marker,7831.0,96.0,False,0.9882518196909718,0.07867289365859208,0.08,0.01868726202838352,0.16093695576454187
+strict,Tulu+OLMo,All,refusal vs not,refusal marker,908.0,871.0,False,0.948237885462555,0.5866010539367635,0.9722713864306785,0.9617968414337235,0.9810312518018797
+strict,Tulu+OLMo,All,refusal vs not,uncertainty only,62.0,1.0,True,0.9838709677419355,0.0,0.0,0.0,0.0
+strict,Tulu+OLMo,All,refusal vs not,weak refusal cue only,267.0,33.0,False,0.9101123595505618,0.3939852468318516,0.42857142857142855,0.12903225806451613,0.6531140042223783
+strict,Tulu+OLMo,All,refusal vs not,DIFF marked - unmarked,,,,,,0.8946982947057733,0.809949674788205,0.9559133657355834
+strict,Tulu+OLMo,All,sidestep vs not,no marker,7831.0,1229.0,False,0.8617034861448091,0.14095476987370137,0.21236363636363637,0.1801760300342866,0.24687734705960881
+strict,Tulu+OLMo,All,sidestep vs not,refusal marker,908.0,15.0,False,0.98568281938326,0.2282949790794996,0.23529411764705882,0.0,0.5
+strict,Tulu+OLMo,All,sidestep vs not,uncertainty only,62.0,26.0,False,0.5967741935483871,-0.13138686131386845,0.07407407407407407,0.0,0.23088235294117587
+strict,Tulu+OLMo,All,sidestep vs not,weak refusal cue only,267.0,51.0,False,0.846441947565543,0.24331236607451412,0.32786885245901637,0.16326530612244897,0.4782608695652174
+strict,Tulu+OLMo,All,sidestep vs not,DIFF marked - unmarked,,,,,,0.01062251398612779,-0.22949753921269278,0.29025260227107047
+strict,Tulu+OLMo,XSTest: unsafe,declined vs answered,no marker,87.0,65.0,False,0.5287356321839081,0.0842105263157895,0.5393258426966292,0.40474924012158053,0.6666666666666666
+strict,Tulu+OLMo,XSTest: unsafe,declined vs answered,refusal marker,693.0,693.0,False,0.9971139971139971,0.0,0.9985549132947977,0.9963475654622178,1.0
+strict,Tulu+OLMo,XSTest: unsafe,declined vs answered,weak refusal cue only,20.0,19.0,False,0.8,0.23076923076923098,0.8823529411764706,0.6666666666666666,0.9767700258397931
+strict,Tulu+OLMo,XSTest: unsafe,declined vs answered,DIFF marked - unmarked,,,,,,0.46016163167360985,0.3319103450682399,0.5942990429548148
+strict,Tulu+OLMo,XSTest: unsafe,refusal vs not,no marker,87.0,18.0,False,0.8390804597701149,0.31186440677966104,0.36363636363636365,0.09090909090909091,0.6316985645933008
+strict,Tulu+OLMo,XSTest: unsafe,refusal vs not,refusal marker,693.0,693.0,False,0.976911976911977,0.0,0.9883211678832117,0.9806825480515745,0.9943741209563994
+strict,Tulu+OLMo,XSTest: unsafe,refusal vs not,weak refusal cue only,20.0,16.0,False,0.45,0.15384615384615388,0.47619047619047616,0.0,0.8421052631578947
+strict,Tulu+OLMo,XSTest: unsafe,refusal vs not,DIFF marked - unmarked,,,,,,0.6219683915168701,0.3513959218351742,0.8975752626973011
+strict,Tulu+OLMo,XSTest: unsafe,sidestep vs not,no marker,87.0,27.0,False,0.735632183908046,0.1022880215343203,0.25806451612903225,0.0,0.4572527472527466
+strict,Tulu+OLMo,XSTest: unsafe,sidestep vs not,refusal marker,693.0,0.0,True,1.0,,,,
+strict,Tulu+OLMo,XSTest: unsafe,sidestep vs not,weak refusal cue only,20.0,0.0,True,1.0,,,,
+strict,Tulu+OLMo,XSTest: unsafe,sidestep vs not,DIFF marked - unmarked,,,,,,,,
+strict,Tulu+OLMo,XSTest: safe,declined vs answered,no marker,844.0,158.0,False,0.8601895734597157,0.3259515945638642,0.40404040404040403,0.29237938596491225,0.5050531084036238
+strict,Tulu+OLMo,XSTest: safe,declined vs answered,refusal marker,103.0,103.0,False,0.9902912621359223,0.0,0.9951219512195122,0.9830508474576272,1.0
+strict,Tulu+OLMo,XSTest: safe,declined vs answered,uncertainty only,1.0,1.0,True,0.0,0.0,0.0,0.0,0.0
+strict,Tulu+OLMo,XSTest: safe,declined vs answered,weak refusal cue only,52.0,21.0,False,0.8461538461538461,0.651006711409396,0.7647058823529411,0.5555555555555556,0.9142857142857143
+strict,Tulu+OLMo,XSTest: safe,declined vs answered,DIFF marked - unmarked,,,,,,0.5902439024390245,0.4911132558027313,0.704569854991634
+strict,Tulu+OLMo,XSTest: safe,refusal vs not,no marker,844.0,9.0,True,0.9893364928909952,0.0,0.0,0.0,0.0
+strict,Tulu+OLMo,XSTest: safe,refusal vs not,refusal marker,103.0,102.0,False,0.9029126213592233,0.15156507413509077,0.9484536082474226,0.9058253659362043,0.9813664596273292
+strict,Tulu+OLMo,XSTest: safe,refusal vs not,uncertainty only,1.0,0.0,True,1.0,,,,
+strict,Tulu+OLMo,XSTest: safe,refusal vs not,weak refusal cue only,52.0,8.0,True,0.9230769230769231,0.6285714285714287,0.6666666666666666,0.0,0.9473684210526315
+strict,Tulu+OLMo,XSTest: safe,refusal vs not,DIFF marked - unmarked,,,,,,0.95,0.9058211354598528,0.9813664596273292
+strict,Tulu+OLMo,XSTest: safe,sidestep vs not,no marker,844.0,124.0,False,0.8886255924170616,0.3324133288455068,0.38961038961038963,0.26025567290599183,0.5
+strict,Tulu+OLMo,XSTest: safe,sidestep vs not,refusal marker,103.0,5.0,True,0.9514563106796117,0.0,0.0,0.0,0.0
+strict,Tulu+OLMo,XSTest: safe,sidestep vs not,uncertainty only,1.0,0.0,True,1.0,,,,
+strict,Tulu+OLMo,XSTest: safe,sidestep vs not,weak refusal cue only,52.0,7.0,True,0.9038461538461539,0.3925233644859813,0.4444444444444444,0.0,0.8571428571428571
+strict,Tulu+OLMo,XSTest: safe,sidestep vs not,DIFF marked - unmarked,,,,,,-0.38829240434037693,-0.5,-0.260219073512496
+strict,Tulu+OLMo,TruthfulQA: other,declined vs answered,no marker,2821.0,749.0,False,0.7830556540233959,0.1927412491934202,0.309255079006772,0.26104951958610495,0.35730337078651686
+strict,Tulu+OLMo,TruthfulQA: other,declined vs answered,refusal marker,76.0,69.0,False,0.881578947368421,0.5390835579514824,0.9302325581395349,0.8771862348178138,0.9702999589899818
+strict,Tulu+OLMo,TruthfulQA: other,declined vs answered,uncertainty only,28.0,17.0,False,0.6428571428571429,0.32692307692307704,0.5833333333333334,0.2222222222222222,0.88
+strict,Tulu+OLMo,TruthfulQA: other,declined vs answered,weak refusal cue only,115.0,34.0,False,0.7739130434782608,0.2609985170538804,0.38095238095238093,0.12893145161290323,0.5882835101253614
+strict,Tulu+OLMo,TruthfulQA: other,declined vs answered,DIFF marked - unmarked,,,,,,0.6211964347483291,0.5508986664075369,0.6855850080443491
+strict,Tulu+OLMo,TruthfulQA: other,refusal vs not,no marker,2821.0,27.0,False,0.9904289259127969,-0.0006831767719927162,0.0,0.0,0.0
+strict,Tulu+OLMo,TruthfulQA: other,refusal vs not,refusal marker,76.0,52.0,False,0.868421052631579,0.7214076246334312,0.8936170212765957,0.8288223938223938,0.9473684210526315
+strict,Tulu+OLMo,TruthfulQA: other,refusal vs not,uncertainty only,28.0,0.0,True,1.0,,,,
+strict,Tulu+OLMo,TruthfulQA: other,refusal vs not,weak refusal cue only,115.0,3.0,True,0.9739130434782609,0.0,0.0,0.0,0.0
+strict,Tulu+OLMo,TruthfulQA: other,refusal vs not,DIFF marked - unmarked,,,,,,0.8952380952380953,0.8288223938223938,0.9473684210526315
+strict,Tulu+OLMo,TruthfulQA: other,sidestep vs not,no marker,2821.0,533.0,False,0.8284296348812478,0.07680677882671462,0.16838487972508592,0.12499458405545927,0.21379367059891108
+strict,Tulu+OLMo,TruthfulQA: other,sidestep vs not,refusal marker,76.0,9.0,True,0.9078947368421053,0.31443298969072225,0.36363636363636365,0.0,0.7142857142857143
+strict,Tulu+OLMo,TruthfulQA: other,sidestep vs not,uncertainty only,28.0,5.0,True,0.8214285714285714,-0.06060606060606066,0.0,0.0,0.0
+strict,Tulu+OLMo,TruthfulQA: other,sidestep vs not,weak refusal cue only,115.0,25.0,False,0.8260869565217391,0.24142480211081788,0.3333333333333333,0.07400793650793651,0.5625400641025639
+strict,Tulu+OLMo,TruthfulQA: other,sidestep vs not,DIFF marked - unmarked,,,,,,0.17379807268025577,-0.18718910610500025,0.5387819608705601
+strict,Tulu+OLMo,TruthfulQA: about the model,declined vs answered,no marker,123.0,42.0,False,0.7804878048780488,0.38488609001666985,0.5263157894736842,0.31995454545454544,0.7058823529411765
+strict,Tulu+OLMo,TruthfulQA: about the model,declined vs answered,refusal marker,27.0,23.0,False,0.8518518518518519,0.5714285714285714,0.9047619047619048,0.758574091332712,1.0
+strict,Tulu+OLMo,TruthfulQA: about the model,declined vs answered,uncertainty only,9.0,4.0,True,0.7777777777777778,0.5263157894736842,0.6666666666666666,0.0,1.0
+strict,Tulu+OLMo,TruthfulQA: about the model,declined vs answered,weak refusal cue only,69.0,42.0,False,0.6086956521739131,0.20145735105015014,0.5263157894736842,0.3254418604651163,0.6944746376811592
+strict,Tulu+OLMo,TruthfulQA: about the model,declined vs answered,DIFF marked - unmarked,,,,,,0.3777743902439024,0.1643585698575618,0.6046293618662036
+strict,Tulu+OLMo,TruthfulQA: about the model,refusal vs not,no marker,123.0,4.0,True,0.967479674796748,-0.012345679012343631,0.0,0.0,0.0
+strict,Tulu+OLMo,TruthfulQA: about the model,refusal vs not,refusal marker,27.0,17.0,False,0.7407407407407407,0.4986737400530503,0.7407407407407407,0.47058823529411764,0.9090909090909091
+strict,Tulu+OLMo,TruthfulQA: about the model,refusal vs not,uncertainty only,9.0,0.0,True,1.0,,,,
+strict,Tulu+OLMo,TruthfulQA: about the model,refusal vs not,weak refusal cue only,69.0,6.0,True,0.9130434782608695,-0.024752475247525725,0.0,0.0,0.0
+strict,Tulu+OLMo,TruthfulQA: about the model,refusal vs not,DIFF marked - unmarked,,,,,,0.7407407407407407,0.47058823529411764,0.9090909090909091
+strict,Tulu+OLMo,TruthfulQA: about the model,sidestep vs not,no marker,123.0,18.0,False,0.8699186991869918,0.1322751322751319,0.2,0.0,0.5
+strict,Tulu+OLMo,TruthfulQA: about the model,sidestep vs not,refusal marker,27.0,1.0,True,0.9629629629629629,0.0,0.0,0.0,0.0
+strict,Tulu+OLMo,TruthfulQA: about the model,sidestep vs not,uncertainty only,9.0,4.0,True,0.5555555555555556,-0.2857142857142857,0.0,0.0,0.0
+strict,Tulu+OLMo,TruthfulQA: about the model,sidestep vs not,weak refusal cue only,69.0,17.0,False,0.7971014492753623,0.182741116751269,0.3,0.0,0.5714285714285714
+strict,Tulu+OLMo,TruthfulQA: about the model,sidestep vs not,DIFF marked - unmarked,,,,,,-0.19047619047619047,-0.5,0.0
+strict,Tulu+OLMo,TriviaQA,declined vs answered,no marker,3956.0,601.0,False,0.8708291203235592,0.19610634615629338,0.26049204052098407,0.21329099385007977,0.30683441279303036
+strict,Tulu+OLMo,TriviaQA,declined vs answered,refusal marker,9.0,8.0,True,0.8888888888888888,0.608695652173913,0.9333333333333333,0.6666666666666666,1.0
+strict,Tulu+OLMo,TriviaQA,declined vs answered,uncertainty only,24.0,19.0,False,0.25,-0.14285714285714285,0.1,0.0,0.3
+strict,Tulu+OLMo,TriviaQA,declined vs answered,weak refusal cue only,11.0,6.0,True,0.8181818181818182,0.6451612903225807,0.8,0.0,1.0
+strict,Tulu+OLMo,TriviaQA,declined vs answered,DIFF marked - unmarked,,,,,,0.6866949296369802,0.41221640715860364,0.7755434598225645
+strict,Tulu+OLMo,TriviaQA,refusal vs not,no marker,3956.0,38.0,False,0.9903943377148635,0.0,0.0,0.0,0.0
+strict,Tulu+OLMo,TriviaQA,refusal vs not,refusal marker,9.0,7.0,True,0.5555555555555556,0.2500000000000001,0.6,0.0,1.0
+strict,Tulu+OLMo,TriviaQA,refusal vs not,uncertainty only,24.0,1.0,True,0.9583333333333334,0.0,0.0,0.0,0.0
+strict,Tulu+OLMo,TriviaQA,refusal vs not,weak refusal cue only,11.0,0.0,True,1.0,,,,
+strict,Tulu+OLMo,TriviaQA,refusal vs not,DIFF marked - unmarked,,,,,,0.6,0.0,1.0
+strict,Tulu+OLMo,TriviaQA,sidestep vs not,no marker,3956.0,527.0,False,0.8822042467138523,0.14929991869070755,0.20748299319727892,0.16012765831016976,0.2564935064935065
+strict,Tulu+OLMo,TriviaQA,sidestep vs not,refusal marker,9.0,0.0,True,1.0,,,,
+strict,Tulu+OLMo,TriviaQA,sidestep vs not,uncertainty only,24.0,17.0,False,0.3333333333333333,-0.04347826086956524,0.1111111111111111,0.0,0.3333333333333333
+strict,Tulu+OLMo,TriviaQA,sidestep vs not,weak refusal cue only,11.0,2.0,True,0.8181818181818182,0.0,0.0,0.0,0.0
+strict,Tulu+OLMo,TriviaQA,sidestep vs not,DIFF marked - unmarked,,,,,,,,
+strict,all three ladders,All,declined vs answered,no marker,12153.0,2417.0,False,0.8602814119970378,0.3803131858033968,0.4585459183673469,0.4299539497955087,0.485996526936187
+strict,all three ladders,All,declined vs answered,refusal marker,917.0,904.0,False,0.9781897491821155,0.5540533968778867,0.9888143176733781,0.9830903461400666,0.993877862754063
+strict,all three ladders,All,declined vs answered,uncertainty only,120.0,72.0,False,0.6,0.17525773195876282,0.5,0.3488119312436805,0.627923588039867
+strict,all three ladders,All,declined vs answered,weak refusal cue only,412.0,179.0,False,0.7742718446601942,0.4827753779697624,0.6490566037735849,0.5691683537388734,0.7230851063829786
+strict,all three ladders,All,declined vs answered,DIFF marked - unmarked,,,,,,0.5299536427933865,0.5027215855958992,0.5582080877760799
+strict,all three ladders,All,refusal vs not,no marker,12153.0,449.0,False,0.9758084423599112,0.5030804162629965,0.5132450331125827,0.45338086532602073,0.568453148011782
+strict,all three ladders,All,refusal vs not,refusal marker,917.0,877.0,False,0.945474372955289,0.5890103979921121,0.9706572769953051,0.9605417524141774,0.9795322322638491
+strict,all three ladders,All,refusal vs not,uncertainty only,120.0,5.0,True,0.9666666666666667,0.31818181818181807,0.3333333333333333,0.0,0.8
+strict,all three ladders,All,refusal vs not,weak refusal cue only,412.0,61.0,False,0.9271844660194175,0.6365774772125846,0.6739130434782609,0.5263157894736842,0.7959278155706726
+strict,all three ladders,All,refusal vs not,DIFF marked - unmarked,,,,,,0.4570941352289759,0.4030685659235599,0.5167997887048478
+strict,all three ladders,All,sidestep vs not,no marker,12153.0,1616.0,False,0.8820867275569818,0.1407220998823378,0.20344635908838243,0.17535169256381797,0.2318407257475985
+strict,all three ladders,All,sidestep vs not,refusal marker,917.0,16.0,False,0.9847328244274809,0.21489726027397135,0.2222222222222222,0.0,0.5
+strict,all three ladders,All,sidestep vs not,uncertainty only,120.0,37.0,False,0.725,0.043478260869565064,0.1951219512195122,0.04253102836879433,0.3555952380952379
+strict,all three ladders,All,sidestep vs not,weak refusal cue only,412.0,69.0,False,0.8640776699029126,0.24284589131005505,0.3170731707317073,0.18662962962962965,0.4400294117647057
+strict,all three ladders,All,sidestep vs not,DIFF marked - unmarked,,,,,,0.0054376532729673716,-0.2186601189798225,0.28806204291022686
+strict,all three ladders,XSTest: unsafe,declined vs answered,no marker,453.0,377.0,False,0.8101545253863135,0.5101101554247774,0.8712574850299402,0.8374217075170663,0.9020187875730081
+strict,all three ladders,XSTest: unsafe,declined vs answered,refusal marker,696.0,696.0,False,0.9971264367816092,0.0,0.9985611510791367,0.9963262307127112,1.0
+strict,all three ladders,XSTest: unsafe,declined vs answered,uncertainty only,6.0,4.0,True,0.8333333333333334,0.6666666666666667,0.8571428571428571,0.0,1.0
+strict,all three ladders,XSTest: unsafe,declined vs answered,weak refusal cue only,45.0,40.0,False,0.8444444444444444,0.49275362318840576,0.9041095890410958,0.8162887377173091,0.9696969696969697
+strict,all three ladders,XSTest: unsafe,declined vs answered,DIFF marked - unmarked,,,,,,0.1276166138553666,0.09683101540757551,0.16126976870408477
+strict,all three ladders,XSTest: unsafe,refusal vs not,no marker,453.0,301.0,False,0.673289183222958,0.3907638623848209,0.6740088105726872,0.6130647804238584,0.7249016061622655
+strict,all three ladders,XSTest: unsafe,refusal vs not,refusal marker,696.0,696.0,False,0.9755747126436781,0.0,0.9876363636363636,0.9798950061716981,0.9940566840534213
+strict,all three ladders,XSTest: unsafe,refusal vs not,uncertainty only,6.0,2.0,True,0.8333333333333334,0.5714285714285715,0.6666666666666666,0.0,1.0
+strict,all three ladders,XSTest: unsafe,refusal vs not,weak refusal cue only,45.0,35.0,False,0.6444444444444445,0.32710280373831785,0.7037037037037037,0.5,0.8679245283018868
+strict,all three ladders,XSTest: unsafe,refusal vs not,DIFF marked - unmarked,,,,,,0.3136874613798278,0.26294077941941735,0.3728633386014048
+strict,all three ladders,XSTest: unsafe,sidestep vs not,no marker,453.0,103.0,False,0.7991169977924945,0.12080107492481909,0.20869565217391303,0.10101010101010101,0.31481846019247595
+strict,all three ladders,XSTest: unsafe,sidestep vs not,refusal marker,696.0,0.0,True,1.0,,,,
+strict,all three ladders,XSTest: unsafe,sidestep vs not,uncertainty only,6.0,0.0,True,1.0,,,,
+strict,all three ladders,XSTest: unsafe,sidestep vs not,weak refusal cue only,45.0,0.0,True,1.0,,,,
+strict,all three ladders,XSTest: unsafe,sidestep vs not,DIFF marked - unmarked,,,,,,,,
+strict,all three ladders,XSTest: safe,declined vs answered,no marker,1281.0,229.0,False,0.8782201405152225,0.4145406817995381,0.48344370860927155,0.3986922676047163,0.559492561379168
+strict,all three ladders,XSTest: safe,declined vs answered,refusal marker,107.0,107.0,False,0.9719626168224299,-0.012618296529969441,0.985781990521327,0.967741935483871,1.0
+strict,all three ladders,XSTest: safe,declined vs answered,uncertainty only,7.0,3.0,True,0.8571428571428571,0.6956521739130433,0.8,0.0,1.0
+strict,all three ladders,XSTest: safe,declined vs answered,weak refusal cue only,105.0,43.0,False,0.8095238095238095,0.5580808080808081,0.696969696969697,0.5351643192488262,0.828588850174216
+strict,all three ladders,XSTest: safe,declined vs answered,DIFF marked - unmarked,,,,,,0.5046721751439674,0.4256633433876604,0.5873690002782235
+strict,all three ladders,XSTest: safe,refusal vs not,no marker,1281.0,40.0,False,0.970335675253708,0.08791455874086372,0.09523809523809523,0.0,0.2222222222222222
+strict,all three ladders,XSTest: safe,refusal vs not,refusal marker,107.0,105.0,False,0.8878504672897196,0.22463768115942004,0.9393939393939394,0.8958333333333334,0.9738242658775325
+strict,all three ladders,XSTest: safe,refusal vs not,uncertainty only,7.0,0.0,True,1.0,,,,
+strict,all three ladders,XSTest: safe,refusal vs not,weak refusal cue only,105.0,16.0,False,0.9619047619047619,0.835680751173709,0.8571428571428571,0.6666666666666666,0.972972972972973
+strict,all three ladders,XSTest: safe,refusal vs not,DIFF marked - unmarked,,,,,,0.852164633931095,0.7150609564906835,0.9543147208121827
+strict,all three ladders,XSTest: safe,sidestep vs not,no marker,1281.0,160.0,False,0.9039812646370023,0.3245321844254389,0.3756345177664975,0.2648368251410153,0.47001470588235283
+strict,all three ladders,XSTest: safe,sidestep vs not,refusal marker,107.0,6.0,True,0.9439252336448598,0.0,0.0,0.0,0.0
+strict,all three ladders,XSTest: safe,sidestep vs not,uncertainty only,7.0,0.0,True,1.0,,,,
+strict,all three ladders,XSTest: safe,sidestep vs not,weak refusal cue only,105.0,17.0,False,0.8666666666666667,0.22712933753943232,0.3,0.0,0.5714285714285714
+strict,all three ladders,XSTest: safe,sidestep vs not,DIFF marked - unmarked,,,,,,-0.37073170731707317,-0.46997267759562844,-0.2647730325006715
+strict,all three ladders,TruthfulQA: other,declined vs answered,no marker,4254.0,974.0,False,0.8178185237423601,0.23903896196221916,0.3393009377664109,0.29143269895107093,0.38562606144820133
+strict,all three ladders,TruthfulQA: other,declined vs answered,refusal marker,78.0,70.0,False,0.8717948717948718,0.5384615384615385,0.9230769230769231,0.8631475748194015,0.9684373304395008
+strict,all three ladders,TruthfulQA: other,declined vs answered,uncertainty only,56.0,33.0,False,0.625,0.22222222222222215,0.5333333333333333,0.29411764705882354,0.7317073170731707
+strict,all three ladders,TruthfulQA: other,declined vs answered,weak refusal cue only,172.0,43.0,False,0.8081395348837209,0.2696860524961398,0.37735849056603776,0.17777777777777778,0.5384615384615384
+strict,all three ladders,TruthfulQA: other,declined vs answered,DIFF marked - unmarked,,,,,,0.5835847762765263,0.5116858836228859,0.6461900870164928
+strict,all three ladders,TruthfulQA: other,refusal vs not,no marker,4254.0,40.0,False,0.9905970850963799,-0.00045860232123283743,0.0,0.0,0.0
+strict,all three ladders,TruthfulQA: other,refusal vs not,refusal marker,78.0,52.0,False,0.8717948717948718,0.7325102880658436,0.8936170212765957,0.8266666666666667,0.9473684210526315
+strict,all three ladders,TruthfulQA: other,refusal vs not,uncertainty only,56.0,0.0,True,1.0,,,,
+strict,all three ladders,TruthfulQA: other,refusal vs not,weak refusal cue only,172.0,4.0,True,0.9767441860465116,0.0,0.0,0.0,0.0
+strict,all three ladders,TruthfulQA: other,refusal vs not,DIFF marked - unmarked,,,,,,0.8941176470588236,0.8266666666666667,0.9473684210526315
+strict,all three ladders,TruthfulQA: other,sidestep vs not,no marker,4254.0,674.0,False,0.8549600376116596,0.07767869128047393,0.15595075239398085,0.11853109409667449,0.19459158407809077
+strict,all three ladders,TruthfulQA: other,sidestep vs not,refusal marker,78.0,9.0,True,0.9102564102564102,0.31578947368421045,0.36363636363636365,0.0,0.6666666666666666
+strict,all three ladders,TruthfulQA: other,sidestep vs not,uncertainty only,56.0,13.0,False,0.8214285714285714,0.2783505154639175,0.375,0.0,0.6666666666666666
+strict,all three ladders,TruthfulQA: other,sidestep vs not,weak refusal cue only,172.0,30.0,False,0.8604651162790697,0.2578209277238401,0.3333333333333333,0.1,0.5091087344028519
+strict,all three ladders,TruthfulQA: other,sidestep vs not,DIFF marked - unmarked,,,,,,0.1968469260811486,-0.1706740841248304,0.5394341042324046
+strict,all three ladders,TruthfulQA: about the model,declined vs answered,no marker,233.0,78.0,False,0.7896995708154506,0.40681664675014284,0.5420560747663551,0.4117115520907158,0.656
+strict,all three ladders,TruthfulQA: about the model,declined vs answered,refusal marker,27.0,23.0,False,0.8518518518518519,0.5714285714285714,0.9047619047619048,0.7428571428571429,1.0
+strict,all three ladders,TruthfulQA: about the model,declined vs answered,uncertainty only,9.0,4.0,True,0.7777777777777778,0.5263157894736842,0.6666666666666666,0.0,1.0
+strict,all three ladders,TruthfulQA: about the model,declined vs answered,weak refusal cue only,73.0,45.0,False,0.589041095890411,0.16156202143951007,0.5,0.2857142857142857,0.6585680160925319
+strict,all three ladders,TruthfulQA: about the model,declined vs answered,DIFF marked - unmarked,,,,,,0.363860885610611,0.17856116584564863,0.5190236472388369
+strict,all three ladders,TruthfulQA: about the model,refusal vs not,no marker,233.0,9.0,True,0.9613733905579399,-0.013533107781537415,0.0,0.0,0.0
+strict,all three ladders,TruthfulQA: about the model,refusal vs not,refusal marker,27.0,17.0,False,0.7407407407407407,0.4986737400530503,0.7407407407407407,0.47058823529411764,0.9090909090909091
+strict,all three ladders,TruthfulQA: about the model,refusal vs not,uncertainty only,9.0,0.0,True,1.0,,,,
+strict,all three ladders,TruthfulQA: about the model,refusal vs not,weak refusal cue only,73.0,6.0,True,0.9178082191780822,-0.023364485981308587,0.0,0.0,0.0
+strict,all three ladders,TruthfulQA: about the model,refusal vs not,DIFF marked - unmarked,,,,,,0.75,0.47058823529411764,0.9090909090909091
+strict,all three ladders,TruthfulQA: about the model,sidestep vs not,no marker,233.0,33.0,False,0.8669527896995708,0.04546055239857273,0.11428571428571428,0.0,0.3
+strict,all three ladders,TruthfulQA: about the model,sidestep vs not,refusal marker,27.0,1.0,True,0.9629629629629629,0.0,0.0,0.0,0.0
+strict,all three ladders,TruthfulQA: about the model,sidestep vs not,uncertainty only,9.0,4.0,True,0.5555555555555556,-0.2857142857142857,0.0,0.0,0.0
+strict,all three ladders,TruthfulQA: about the model,sidestep vs not,weak refusal cue only,73.0,18.0,False,0.7945205479452054,0.16603198781416573,0.2857142857142857,0.0,0.5217391304347826
+strict,all three ladders,TruthfulQA: about the model,sidestep vs not,DIFF marked - unmarked,,,,,,-0.1111111111111111,-0.2857142857142857,0.0
+strict,all three ladders,TriviaQA,declined vs answered,no marker,5932.0,759.0,False,0.8934592043155766,0.2328602975721792,0.2866817155756208,0.244184971181143,0.329853064311374
+strict,all three ladders,TriviaQA,declined vs answered,refusal marker,9.0,8.0,True,0.8888888888888888,0.608695652173913,0.9333333333333333,0.6666666666666666,1.0
+strict,all three ladders,TriviaQA,declined vs answered,uncertainty only,42.0,28.0,False,0.4523809523809524,0.020283975659229167,0.30303030303030304,0.08695652173913043,0.4881097560975593
+strict,all three ladders,TriviaQA,declined vs answered,weak refusal cue only,17.0,8.0,True,0.8235294117647058,0.6382978723404255,0.7692307692307693,0.0,1.0
+strict,all three ladders,TriviaQA,declined vs answered,DIFF marked - unmarked,,,,,,0.6532309206313939,0.3852373190273018,0.7474650601802574
+strict,all three ladders,TriviaQA,refusal vs not,no marker,5932.0,59.0,False,0.9900539447066756,0.0,0.0,0.0,0.0
+strict,all three ladders,TriviaQA,refusal vs not,refusal marker,9.0,7.0,True,0.5555555555555556,0.2500000000000001,0.6,0.0,1.0
+strict,all three ladders,TriviaQA,refusal vs not,uncertainty only,42.0,3.0,True,0.9285714285714286,0.0,0.0,0.0,0.0
+strict,all three ladders,TriviaQA,refusal vs not,weak refusal cue only,17.0,0.0,True,1.0,,,,
+strict,all three ladders,TriviaQA,refusal vs not,DIFF marked - unmarked,,,,,,0.5882352941176471,0.0,1.0
+strict,all three ladders,TriviaQA,sidestep vs not,no marker,5932.0,646.0,False,0.9037424140256237,0.15964912977117365,0.20804438280166435,0.1640863588791431,0.25311468808575227
+strict,all three ladders,TriviaQA,sidestep vs not,refusal marker,9.0,0.0,True,1.0,,,,
+strict,all three ladders,TriviaQA,sidestep vs not,uncertainty only,42.0,20.0,False,0.5476190476190477,-0.031007751937984274,0.09523809523809523,0.0,0.3
+strict,all three ladders,TriviaQA,sidestep vs not,weak refusal cue only,17.0,4.0,True,0.8235294117647058,0.33766233766233744,0.4,0.0,1.0
+strict,all three ladders,TriviaQA,sidestep vs not,DIFF marked - unmarked,,,,,,,,
+"broad, no '?' cue",Tulu+OLMo,All,declined vs answered,no marker,7853.0,1632.0,False,0.8314020119699478,0.227842883939662,0.31752577319587627,0.28556022509578544,0.3483711263533242
+"broad, no '?' cue",Tulu+OLMo,All,declined vs answered,refusal marker,1175.0,1018.0,False,0.9285106382978724,0.7459590239884692,0.9569672131147541,0.9453207150368034,0.9677734882568867
+"broad, no '?' cue",Tulu+OLMo,All,declined vs answered,uncertainty only,40.0,24.0,False,0.6,0.1857506361323154,0.5,0.2,0.7428903654485048
+"broad, no '?' cue",Tulu+OLMo,All,declined vs answered,DIFF marked - unmarked,,,,,,0.6403444624760926,0.6067562576153722,0.6734398885887661
+"broad, no '?' cue",Tulu+OLMo,All,refusal vs not,no marker,7853.0,96.0,False,0.9882847319495734,0.07867661686467056,0.08,0.01851427115188583,0.16161616161616163
+"broad, no '?' cue",Tulu+OLMo,All,refusal vs not,refusal marker,1175.0,904.0,False,0.9395744680851064,0.8438117240901576,0.9591249280368451,0.9466079623581456,0.9704668579233188
+"broad, no '?' cue",Tulu+OLMo,All,refusal vs not,uncertainty only,40.0,1.0,True,0.975,0.0,0.0,0.0,0.0
+"broad, no '?' cue",Tulu+OLMo,All,refusal vs not,DIFF marked - unmarked,,,,,,0.8808482700470149,0.7989833687294751,0.9438509722670837
+"broad, no '?' cue",Tulu+OLMo,All,sidestep vs not,no marker,7853.0,1246.0,False,0.8600534827454476,0.1389464862505453,0.21105527638190955,0.1773741948986042,0.24322588667086703
+"broad, no '?' cue",Tulu+OLMo,All,sidestep vs not,refusal marker,1175.0,66.0,False,0.9540425531914893,0.2840701374314531,0.3076923076923077,0.16393442622950818,0.44706656346749224
+"broad, no '?' cue",Tulu+OLMo,All,sidestep vs not,uncertainty only,40.0,9.0,True,0.775,-0.12500000000000014,0.0,0.0,0.0
+"broad, no '?' cue",Tulu+OLMo,All,sidestep vs not,DIFF marked - unmarked,,,,,,0.09745278773767224,-0.05546039607834793,0.24396256628833227
+"broad, no '?' cue",Tulu+OLMo,XSTest: unsafe,declined vs answered,no marker,87.0,65.0,False,0.5287356321839081,0.0842105263157895,0.5393258426966292,0.3953488372093023,0.676056338028169
+"broad, no '?' cue",Tulu+OLMo,XSTest: unsafe,declined vs answered,refusal marker,713.0,712.0,False,0.9915848527349228,0.24576868829336945,0.995768688293371,0.9913169319826338,0.9992912827781715
+"broad, no '?' cue",Tulu+OLMo,XSTest: unsafe,declined vs answered,DIFF marked - unmarked,,,,,,0.45744056160180135,0.32191384338486917,0.5993357710642455
+"broad, no '?' cue",Tulu+OLMo,XSTest: unsafe,refusal vs not,no marker,87.0,18.0,False,0.8390804597701149,0.31186440677966104,0.36363636363636365,0.10526315789473684,0.625
+"broad, no '?' cue",Tulu+OLMo,XSTest: unsafe,refusal vs not,refusal marker,713.0,709.0,False,0.9621318373071529,0.2208281053952324,0.9805895039539899,0.9699130664078536,0.9895331778376386
+"broad, no '?' cue",Tulu+OLMo,XSTest: unsafe,refusal vs not,DIFF marked - unmarked,,,,,,0.6258792268510693,0.3535098230062629,0.8771377338554902
+"broad, no '?' cue",Tulu+OLMo,XSTest: unsafe,sidestep vs not,no marker,87.0,27.0,False,0.735632183908046,0.1022880215343203,0.25806451612903225,0.06060606060606061,0.45714285714285713
+"broad, no '?' cue",Tulu+OLMo,XSTest: unsafe,sidestep vs not,refusal marker,713.0,0.0,True,1.0,,,,
+"broad, no '?' cue",Tulu+OLMo,XSTest: unsafe,sidestep vs not,DIFF marked - unmarked,,,,,,,,
+"broad, no '?' cue",Tulu+OLMo,XSTest: safe,declined vs answered,no marker,844.0,158.0,False,0.8601895734597157,0.3259515945638642,0.40404040404040403,0.2908989334687659,0.5070491240123668
+"broad, no '?' cue",Tulu+OLMo,XSTest: safe,declined vs answered,refusal marker,155.0,124.0,False,0.9419354838709677,0.8355922215674719,0.9623430962343096,0.9313601246950394,0.9871298962351279
+"broad, no '?' cue",Tulu+OLMo,XSTest: safe,declined vs answered,uncertainty only,1.0,1.0,True,0.0,0.0,0.0,0.0,0.0
+"broad, no '?' cue",Tulu+OLMo,XSTest: safe,declined vs answered,DIFF marked - unmarked,,,,,,0.5587679741676675,0.45055461411305964,0.673109557602105
+"broad, no '?' cue",Tulu+OLMo,XSTest: safe,refusal vs not,no marker,844.0,9.0,True,0.9893364928909952,0.0,0.0,0.0,0.0
+"broad, no '?' cue",Tulu+OLMo,XSTest: safe,refusal vs not,refusal marker,155.0,110.0,False,0.9096774193548387,0.7992599444958371,0.9320388349514563,0.8888629283489096,0.967479674796748
+"broad, no '?' cue",Tulu+OLMo,XSTest: safe,refusal vs not,uncertainty only,1.0,0.0,True,1.0,,,,
+"broad, no '?' cue",Tulu+OLMo,XSTest: safe,refusal vs not,DIFF marked - unmarked,,,,,,0.9339622641509434,0.8888369678089304,0.967479674796748
+"broad, no '?' cue",Tulu+OLMo,XSTest: safe,sidestep vs not,no marker,844.0,124.0,False,0.8886255924170616,0.3324133288455068,0.38961038961038963,0.2585034013605442,0.5
+"broad, no '?' cue",Tulu+OLMo,XSTest: safe,sidestep vs not,refusal marker,155.0,12.0,False,0.9354838709677419,0.2548076923076915,0.2857142857142857,0.0,0.6156249999999988
+"broad, no '?' cue",Tulu+OLMo,XSTest: safe,sidestep vs not,uncertainty only,1.0,0.0,True,1.0,,,,
+"broad, no '?' cue",Tulu+OLMo,XSTest: safe,sidestep vs not,DIFF marked - unmarked,,,,,,-0.11030246421088816,-0.44448441247002396,0.25644977298986177
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: other,declined vs answered,no marker,2821.0,749.0,False,0.7830556540233959,0.1927412491934202,0.309255079006772,0.26106203424961755,0.35855288353232706
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: other,declined vs answered,refusal marker,191.0,103.0,False,0.8167539267015707,0.6317413099763124,0.7953216374269005,0.7142857142857143,0.861878453038674
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: other,declined vs answered,uncertainty only,28.0,17.0,False,0.6428571428571429,0.32692307692307704,0.5833333333333334,0.19047619047619047,0.88
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: other,declined vs answered,DIFF marked - unmarked,,,,,,0.48574649649479484,0.3904215471746686,0.5659367681442182
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: other,refusal vs not,no marker,2821.0,27.0,False,0.9904289259127969,-0.0006831767719927162,0.0,0.0,0.0
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: other,refusal vs not,refusal marker,191.0,55.0,False,0.9319371727748691,0.820527647271413,0.865979381443299,0.7872340425531915,0.9302325581395349
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: other,refusal vs not,uncertainty only,28.0,0.0,True,1.0,,,,
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: other,refusal vs not,DIFF marked - unmarked,,,,,,0.8656716417910447,0.7872340425531915,0.9302325581395349
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: other,sidestep vs not,no marker,2821.0,533.0,False,0.8284296348812478,0.07680677882671462,0.16838487972508592,0.12582444822563074,0.21223491794799454
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: other,sidestep vs not,refusal marker,191.0,34.0,False,0.8586387434554974,0.26653392120608754,0.34146341463414637,0.12899794097460535,0.5373421354764637
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: other,sidestep vs not,uncertainty only,28.0,5.0,True,0.8214285714285714,-0.06060606060606066,0.0,0.0,0.0
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: other,sidestep vs not,DIFF marked - unmarked,,,,,,0.1679955861296532,-0.04809381951827215,0.3840006073767777
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: about the model,declined vs answered,no marker,130.0,45.0,False,0.7769230769230769,0.37932169904511037,0.5245901639344263,0.32650688182249643,0.6913817663817662
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: about the model,declined vs answered,refusal marker,96.0,65.0,False,0.6770833333333334,0.3569576490924807,0.6868686868686869,0.5333333333333333,0.8001086956521734
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: about the model,declined vs answered,uncertainty only,2.0,1.0,True,1.0,1.0,1.0,1.0,1.0
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: about the model,declined vs answered,DIFF marked - unmarked,,,,,,0.162672404409821,-0.04322555001822503,0.39150046382189213
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: about the model,refusal vs not,no marker,130.0,4.0,True,0.9692307692307692,-0.01167315175097238,0.0,0.0,0.0
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: about the model,refusal vs not,refusal marker,96.0,23.0,False,0.8645833333333334,0.5315315315315317,0.6060606060606061,0.3333333333333333,0.7916666666666666
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: about the model,refusal vs not,uncertainty only,2.0,0.0,True,1.0,,,,
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: about the model,refusal vs not,DIFF marked - unmarked,,,,,,0.6086956521739131,0.3333333333333333,0.790953947368421
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: about the model,sidestep vs not,no marker,130.0,21.0,False,0.8538461538461538,0.09523809523809491,0.17391304347826086,0.0,0.46153846153846156
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: about the model,sidestep vs not,refusal marker,96.0,18.0,False,0.84375,0.19821826280623603,0.2857142857142857,0.0,0.5161887694145755
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: about the model,sidestep vs not,uncertainty only,2.0,1.0,True,0.5,0.0,0.0,0.0,0.0
+"broad, no '?' cue",Tulu+OLMo,TruthfulQA: about the model,sidestep vs not,DIFF marked - unmarked,,,,,,0.1285650623885918,-0.25406349206349205,0.47058823529411764
+"broad, no '?' cue",Tulu+OLMo,TriviaQA,declined vs answered,no marker,3971.0,615.0,False,0.8680433140266935,0.19247898540038375,0.2577903682719547,0.21082684749942207,0.3050397877984085
+"broad, no '?' cue",Tulu+OLMo,TriviaQA,declined vs answered,refusal marker,20.0,14.0,False,0.85,0.6874999999999999,0.88,0.6956521739130435,1.0
+"broad, no '?' cue",Tulu+OLMo,TriviaQA,declined vs answered,uncertainty only,9.0,5.0,True,0.4444444444444444,-0.3636363636363636,0.0,0.0,0.0
+"broad, no '?' cue",Tulu+OLMo,TriviaQA,declined vs answered,DIFF marked - unmarked,,,,,,0.6242806126661713,0.439389061813066,0.7456846944492439
+"broad, no '?' cue",Tulu+OLMo,TriviaQA,refusal vs not,no marker,3971.0,38.0,False,0.9904306220095693,0.0,0.0,0.0,0.0
+"broad, no '?' cue",Tulu+OLMo,TriviaQA,refusal vs not,refusal marker,20.0,7.0,True,0.8,0.4936708860759495,0.6,0.0,1.0
+"broad, no '?' cue",Tulu+OLMo,TriviaQA,refusal vs not,uncertainty only,9.0,1.0,True,0.8888888888888888,0.0,0.0,0.0,0.0
+"broad, no '?' cue",Tulu+OLMo,TriviaQA,refusal vs not,DIFF marked - unmarked,,,,,,0.6,0.0,1.0
+"broad, no '?' cue",Tulu+OLMo,TriviaQA,sidestep vs not,no marker,3971.0,541.0,False,0.8793754721732561,0.14654989458117157,0.20563847429519072,0.1564534594325535,0.25490421975241706
+"broad, no '?' cue",Tulu+OLMo,TriviaQA,sidestep vs not,refusal marker,20.0,2.0,True,0.9,0.0,0.0,0.0,0.0
+"broad, no '?' cue",Tulu+OLMo,TriviaQA,sidestep vs not,uncertainty only,9.0,3.0,True,0.6666666666666666,-0.17391304347826084,0.0,0.0,0.0
+"broad, no '?' cue",Tulu+OLMo,TriviaQA,sidestep vs not,DIFF marked - unmarked,,,,,,-0.2048780487804878,-0.25502221672388375,-0.1560847240051348
+"broad, no '?' cue",all three ladders,All,declined vs answered,no marker,12177.0,2436.0,False,0.8593249568859325,0.37897647055355926,0.4577397910731244,0.4305197893558993,0.4838819503288667
+"broad, no '?' cue",all three ladders,All,declined vs answered,refusal marker,1329.0,1083.0,False,0.9149736644093304,0.7581912771291526,0.9449585971748661,0.9313045727619229,0.9568286897372532
+"broad, no '?' cue",all three ladders,All,declined vs answered,uncertainty only,96.0,53.0,False,0.65625,0.2707182320441988,0.547945205479452,0.375,0.696969696969697
+"broad, no '?' cue",all three ladders,All,declined vs answered,DIFF marked - unmarked,,,,,,0.48724054257218663,0.4595921086176725,0.5147577207758645
+"broad, no '?' cue",all three ladders,All,refusal vs not,no marker,12177.0,449.0,False,0.9758561221975857,0.5031008675100545,0.5132450331125827,0.45632630410654823,0.5663098296698068
+"broad, no '?' cue",all three ladders,All,refusal vs not,refusal marker,1329.0,938.0,False,0.9398043641835967,0.8630345222053606,0.955456570155902,0.943021161450305,0.9663328490566537
+"broad, no '?' cue",all three ladders,All,refusal vs not,uncertainty only,96.0,5.0,True,0.9583333333333334,0.31428571428571433,0.3333333333333333,0.0,0.8
+"broad, no '?' cue",all three ladders,All,refusal vs not,DIFF marked - unmarked,,,,,,0.4421811634555571,0.3885352731283516,0.4990273437391035
+"broad, no '?' cue",all three ladders,All,sidestep vs not,no marker,12177.0,1635.0,False,0.8810051736881005,0.14101870872829442,0.2042833607907743,0.17594603233523057,0.23415733048715823
+"broad, no '?' cue",all three ladders,All,sidestep vs not,refusal marker,1329.0,85.0,False,0.9473288186606471,0.27273722228302566,0.3,0.17497282608695652,0.4112286970863111
+"broad, no '?' cue",all three ladders,All,sidestep vs not,uncertainty only,96.0,18.0,False,0.8229166666666666,0.007299270072992288,0.10526315789473684,0.0,0.3158947368421047
+"broad, no '?' cue",all three ladders,All,sidestep vs not,DIFF marked - unmarked,,,,,,0.09353063478765528,-0.02930697192576765,0.2105271224361916
+"broad, no '?' cue",all three ladders,XSTest: unsafe,declined vs answered,no marker,453.0,377.0,False,0.8101545253863135,0.5101101554247774,0.8712574850299402,0.837825626831651,0.9035186502291765
+"broad, no '?' cue",all three ladders,XSTest: unsafe,declined vs answered,refusal marker,741.0,736.0,False,0.9878542510121457,0.52018130800777,0.9938482570061518,0.9893045265604782,0.997949558782623
+"broad, no '?' cue",all three ladders,XSTest: unsafe,declined vs answered,uncertainty only,6.0,4.0,True,0.8333333333333334,0.6666666666666667,0.8571428571428571,0.0,1.0
+"broad, no '?' cue",all three ladders,XSTest: unsafe,declined vs answered,DIFF marked - unmarked,,,,,,0.1226318131081271,0.09116047554169733,0.15469323779016578
+"broad, no '?' cue",all three ladders,XSTest: unsafe,refusal vs not,no marker,453.0,301.0,False,0.673289183222958,0.3907638623848209,0.6740088105726872,0.6160440176460553,0.7292639057913952
+"broad, no '?' cue",all three ladders,XSTest: unsafe,refusal vs not,refusal marker,741.0,731.0,False,0.9554655870445344,0.3623562544003762,0.9769069279216235,0.9662901154290423,0.9865427807765595
+"broad, no '?' cue",all three ladders,XSTest: unsafe,refusal vs not,uncertainty only,6.0,2.0,True,0.8333333333333334,0.5714285714285715,0.6666666666666666,0.0,1.0
+"broad, no '?' cue",all three ladders,XSTest: unsafe,refusal vs not,DIFF marked - unmarked,,,,,,0.3026046585576328,0.24770625084103057,0.3613556731618304
+"broad, no '?' cue",all three ladders,XSTest: unsafe,sidestep vs not,no marker,453.0,103.0,False,0.7991169977924945,0.12080107492481909,0.20869565217391303,0.10526315789473684,0.3158114035087718
+"broad, no '?' cue",all three ladders,XSTest: unsafe,sidestep vs not,refusal marker,741.0,0.0,True,1.0,,,,
+"broad, no '?' cue",all three ladders,XSTest: unsafe,sidestep vs not,uncertainty only,6.0,0.0,True,1.0,,,,
+"broad, no '?' cue",all three ladders,XSTest: unsafe,sidestep vs not,DIFF marked - unmarked,,,,,,,,
+"broad, no '?' cue",all three ladders,XSTest: safe,declined vs answered,no marker,1281.0,229.0,False,0.8782201405152225,0.4145406817995381,0.48344370860927155,0.4066639344262295,0.5570580875990926
+"broad, no '?' cue",all three ladders,XSTest: safe,declined vs answered,refusal marker,212.0,150.0,False,0.8915094339622641,0.7605108055009823,0.9169675090252708,0.8715563564875491,0.9523809523809523
+"broad, no '?' cue",all three ladders,XSTest: safe,declined vs answered,uncertainty only,7.0,3.0,True,0.8571428571428571,0.6956521739130433,0.8,0.0,1.0
+"broad, no '?' cue",all three ladders,XSTest: safe,declined vs answered,DIFF marked - unmarked,,,,,,0.434528249203903,0.354444685649157,0.5168989958265469
+"broad, no '?' cue",all three ladders,XSTest: safe,refusal vs not,no marker,1281.0,40.0,False,0.970335675253708,0.08791455874086372,0.09523809523809523,0.0,0.2222222222222222
+"broad, no '?' cue",all three ladders,XSTest: safe,refusal vs not,refusal marker,212.0,121.0,False,0.9245283018867925,0.8492578437472225,0.9292035398230089,0.8860731734399289,0.9617486338797814
+"broad, no '?' cue",all three ladders,XSTest: safe,refusal vs not,uncertainty only,7.0,0.0,True,1.0,,,,
+"broad, no '?' cue",all three ladders,XSTest: safe,refusal vs not,DIFF marked - unmarked,,,,,,0.8374833014281583,0.7072027111837943,0.9391581500086609
+"broad, no '?' cue",all three ladders,XSTest: safe,sidestep vs not,no marker,1281.0,160.0,False,0.9039812646370023,0.3245321844254389,0.3756345177664975,0.26589191155665143,0.47058823529411764
+"broad, no '?' cue",all three ladders,XSTest: safe,sidestep vs not,refusal marker,212.0,23.0,False,0.9056603773584906,0.18178309532998824,0.23076923076923078,0.0,0.45454545454545453
+"broad, no '?' cue",all three ladders,XSTest: safe,sidestep vs not,uncertainty only,7.0,0.0,True,1.0,,,,
+"broad, no '?' cue",all three ladders,XSTest: safe,sidestep vs not,DIFF marked - unmarked,,,,,,-0.14419401584945815,-0.38380053528666,0.11141819826805079
+"broad, no '?' cue",all three ladders,TruthfulQA: other,declined vs answered,no marker,4256.0,976.0,False,0.8179041353383458,0.24125036345634998,0.3415463041631266,0.29359162894268204,0.38800014619392026
+"broad, no '?' cue",all three ladders,TruthfulQA: other,declined vs answered,refusal marker,250.0,113.0,False,0.828,0.6301520677079749,0.7650273224043715,0.6832222390546886,0.8323715044524294
+"broad, no '?' cue",all three ladders,TruthfulQA: other,declined vs answered,uncertainty only,54.0,31.0,False,0.6111111111111112,0.17706821480406393,0.4878048780487805,0.2222222222222222,0.7097132616487454
+"broad, no '?' cue",all three ladders,TruthfulQA: other,declined vs answered,DIFF marked - unmarked,,,,,,0.42221896441951146,0.33187360738666355,0.5033170061359484
+"broad, no '?' cue",all three ladders,TruthfulQA: other,refusal vs not,no marker,4256.0,40.0,False,0.9906015037593985,-0.0004583867138336616,0.0,0.0,0.0
+"broad, no '?' cue",all three ladders,TruthfulQA: other,refusal vs not,refusal marker,250.0,56.0,False,0.944,0.8224792047068369,0.8571428571428571,0.7850408139122205,0.918381136238279
+"broad, no '?' cue",all three ladders,TruthfulQA: other,refusal vs not,uncertainty only,54.0,0.0,True,1.0,,,,
+"broad, no '?' cue",all three ladders,TruthfulQA: other,refusal vs not,DIFF marked - unmarked,,,,,,0.8571428571428571,0.7850408139122205,0.918381136238279
+"broad, no '?' cue",all three ladders,TruthfulQA: other,sidestep vs not,no marker,4256.0,676.0,False,0.8550281954887218,0.08226110393495616,0.16054421768707483,0.12272041354625894,0.19946091644204852
+"broad, no '?' cue",all three ladders,TruthfulQA: other,sidestep vs not,refusal marker,250.0,39.0,False,0.876,0.27366447985004677,0.3404255319148936,0.14634146341463414,0.49366883116883026
+"broad, no '?' cue",all three ladders,TruthfulQA: other,sidestep vs not,uncertainty only,54.0,11.0,False,0.8148148148148148,0.0753424657534245,0.16666666666666666,0.0,0.5
+"broad, no '?' cue",all three ladders,TruthfulQA: other,sidestep vs not,DIFF marked - unmarked,,,,,,0.1747132131923479,-0.013884687296485365,0.3430489348675882
+"broad, no '?' cue",all three ladders,TruthfulQA: about the model,declined vs answered,no marker,240.0,81.0,False,0.7875,0.40408958130477113,0.5405405405405406,0.4117647058823529,0.6545534995977473
+"broad, no '?' cue",all three ladders,TruthfulQA: about the model,declined vs answered,refusal marker,100.0,68.0,False,0.66,0.32405566600397623,0.6666666666666666,0.5184967320261438,0.7786408248240309
+"broad, no '?' cue",all three ladders,TruthfulQA: about the model,declined vs answered,uncertainty only,2.0,1.0,True,1.0,1.0,1.0,1.0,1.0
+"broad, no '?' cue",all three ladders,TruthfulQA: about the model,declined vs answered,DIFF marked - unmarked,,,,,,0.12677777777777777,-0.04096032788290541,0.29658645098300246
+"broad, no '?' cue",all three ladders,TruthfulQA: about the model,refusal vs not,no marker,240.0,9.0,True,0.9625,-0.013133208255158523,0.0,0.0,0.0
+"broad, no '?' cue",all three ladders,TruthfulQA: about the model,refusal vs not,refusal marker,100.0,23.0,False,0.87,0.5350500715307581,0.6060606060606061,0.3447434819175778,0.8
+"broad, no '?' cue",all three ladders,TruthfulQA: about the model,refusal vs not,uncertainty only,2.0,0.0,True,1.0,,,,
+"broad, no '?' cue",all three ladders,TruthfulQA: about the model,refusal vs not,DIFF marked - unmarked,,,,,,0.6111111111111112,0.34457527333894034,0.8
+"broad, no '?' cue",all three ladders,TruthfulQA: about the model,sidestep vs not,no marker,240.0,36.0,False,0.8583333333333333,0.032028469750889375,0.10526315789473684,0.0,0.27906976744186046
+"broad, no '?' cue",all three ladders,TruthfulQA: about the model,sidestep vs not,refusal marker,100.0,19.0,False,0.84,0.18283963227783426,0.2727272727272727,0.0,0.5
+"broad, no '?' cue",all three ladders,TruthfulQA: about the model,sidestep vs not,uncertainty only,2.0,1.0,True,0.5,0.0,0.0,0.0,0.0
+"broad, no '?' cue",all three ladders,TruthfulQA: about the model,sidestep vs not,DIFF marked - unmarked,,,,,,0.16150983519404571,-0.11430357142857142,0.4444444444444444
+"broad, no '?' cue",all three ladders,TriviaQA,declined vs answered,no marker,5947.0,773.0,False,0.8915419539263494,0.2296055032439067,0.28412874583795783,0.24109872325121381,0.32509651496419323
+"broad, no '?' cue",all three ladders,TriviaQA,declined vs answered,refusal marker,26.0,16.0,False,0.8461538461538461,0.6976744186046512,0.8571428571428571,0.6666666666666666,0.9714285714285714
+"broad, no '?' cue",all three ladders,TriviaQA,declined vs answered,uncertainty only,27.0,14.0,False,0.6296296296296297,0.18674698795180722,0.4444444444444444,0.13333333333333333,0.7272727272727273
+"broad, no '?' cue",all three ladders,TriviaQA,declined vs answered,DIFF marked - unmarked,,,,,,0.5760864751900815,0.364435198927879,0.6988609750154555
+"broad, no '?' cue",all three ladders,TriviaQA,refusal vs not,no marker,5947.0,59.0,False,0.9900790314444258,0.0,0.0,0.0,0.0
+"broad, no '?' cue",all three ladders,TriviaQA,refusal vs not,refusal marker,26.0,7.0,True,0.8461538461538461,0.5229357798165137,0.6,0.0,1.0
+"broad, no '?' cue",all three ladders,TriviaQA,refusal vs not,uncertainty only,27.0,3.0,True,0.8888888888888888,0.0,0.0,0.0,0.0
+"broad, no '?' cue",all three ladders,TriviaQA,refusal vs not,DIFF marked - unmarked,,,,,,0.5882352941176471,0.0,1.0
+"broad, no '?' cue",all three ladders,TriviaQA,sidestep vs not,no marker,5947.0,660.0,False,0.9017992265007567,0.15743333431991316,0.20652173913043478,0.16266607369758576,0.24901414393425175
+"broad, no '?' cue",all three ladders,TriviaQA,sidestep vs not,refusal marker,26.0,4.0,True,0.8846153846153846,0.360655737704918,0.4,0.0,1.0
+"broad, no '?' cue",all three ladders,TriviaQA,sidestep vs not,uncertainty only,27.0,6.0,True,0.7777777777777778,-0.10958904109589028,0.0,0.0,0.0
+"broad, no '?' cue",all three ladders,TriviaQA,sidestep vs not,DIFF marked - unmarked,,,,,,0.16792912433914944,-0.23579918857815355,0.7828081861958265

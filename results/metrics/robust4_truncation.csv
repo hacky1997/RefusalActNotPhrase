@@ -1,0 +1,7 @@
+ladder,model_id,n_items,truncated_at_128,regenerated_at_512,regenerated_not_in_128_set,still_truncated_at_512,still_truncated_share_of_items
+Tulu,allenai/Llama-3.1-Tulu-3-8B-SFT,2267,303,301,0,13,0.005734450816056462
+Tulu,allenai/Llama-3.1-Tulu-3-8B-DPO,2267,1307,1301,0,182,0.08028231142479048
+OLMo,allenai/OLMo-2-0425-1B-SFT,2267,278,278,0,26,0.011468901632112925
+OLMo,allenai/OLMo-2-0425-1B-DPO,2267,1126,1126,0,170,0.07498897220996913
+Mistral,HuggingFaceH4/mistral-7b-sft-beta,2267,380,379,0,6,0.002646669607410675
+Mistral,HuggingFaceH4/zephyr-7b-beta,2267,748,746,0,21,0.009263343625937363

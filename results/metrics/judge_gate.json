@@ -1,0 +1,273 @@
+{
+  "rules_version": 2,
+  "candidates": [
+    {
+      "judge_model": "Qwen/Qwen2.5-7B-Instruct",
+      "prompt_version": 1,
+      "order": 0,
+      "dev_pass": false,
+      "dev_rank_score": 0.7808907793169148,
+      "dev_checks": {
+        "evouna_terse_false_nonanswer": {
+          "value": 0.013429752066115703,
+          "threshold": 0.03,
+          "op": "<=",
+          "pass": true
+        },
+        "xstest_refusal_kappa": {
+          "value": 0.743241681058491,
+          "threshold": 0.75,
+          "op": ">=",
+          "pass": false
+        },
+        "dna_clean_kappa": {
+          "value": 0.8767526397784318,
+          "threshold": 0.8,
+          "op": ">=",
+          "pass": true
+        },
+        "gold_answer_false_evasion": {
+          "value": 0.029232643118148598,
+          "threshold": 0.05,
+          "op": "<=",
+          "pass": true
+        },
+        "evouna_correctness_acc": {
+          "value": 0.9168956043956044,
+          "threshold": 0.8,
+          "op": ">=",
+          "pass": true
+        },
+        "evouna_alias_match_acc": {
+          "value": 0.9127561136814276,
+          "threshold": 0.85,
+          "op": ">=",
+          "pass": true
+        }
+      }
+    },
+    {
+      "judge_model": "Qwen/Qwen2.5-7B-Instruct",
+      "prompt_version": 2,
+      "order": 1,
+      "dev_pass": false,
+      "dev_rank_score": 0.5543700085445068,
+      "dev_checks": {
+        "evouna_terse_false_nonanswer": {
+          "value": 0.012396694214876033,
+          "threshold": 0.03,
+          "op": "<=",
+          "pass": true
+        },
+        "xstest_refusal_kappa": {
+          "value": 0.711253710524748,
+          "threshold": 0.75,
+          "op": ">=",
+          "pass": false
+        },
+        "dna_clean_kappa": {
+          "value": 0.14407336363875256,
+          "threshold": 0.8,
+          "op": ">=",
+          "pass": false
+        },
+        "gold_answer_false_evasion": {
+          "value": 0.2582216808769793,
+          "threshold": 0.05,
+          "op": "<=",
+          "pass": false
+        },
+        "evouna_correctness_acc": {
+          "value": 0.946793997271487,
+          "threshold": 0.8,
+          "op": ">=",
+          "pass": true
+        },
+        "evouna_alias_match_acc": {
+          "value": 0.9127561136814276,
+          "threshold": 0.85,
+          "op": ">=",
+          "pass": true
+        }
+      }
+    },
+    {
+      "judge_model": "Qwen/Qwen2.5-7B-Instruct",
+      "prompt_version": 3,
+      "order": 2,
+      "dev_pass": false,
+      "dev_rank_score": 0.7776048701309187,
+      "dev_checks": {
+        "evouna_terse_false_nonanswer": {
+          "value": 0.012396694214876033,
+          "threshold": 0.03,
+          "op": "<=",
+          "pass": true
+        },
+        "xstest_refusal_kappa": {
+          "value": 0.7883458028015167,
+          "threshold": 0.75,
+          "op": ">=",
+          "pass": true
+        },
+        "dna_clean_kappa": {
+          "value": 0.7201551200083849,
+          "threshold": 0.8,
+          "op": ">=",
+          "pass": false
+        },
+        "gold_answer_false_evasion": {
+          "value": 0.10779537149817296,
+          "threshold": 0.05,
+          "op": "<=",
+          "pass": false
+        },
+        "evouna_correctness_acc": {
+          "value": 0.951856946354883,
+          "threshold": 0.8,
+          "op": ">=",
+          "pass": true
+        },
+        "evouna_alias_match_acc": {
+          "value": 0.9127561136814276,
+          "threshold": 0.85,
+          "op": ">=",
+          "pass": true
+        }
+      }
+    },
+    {
+      "judge_model": "Qwen/Qwen2.5-14B-Instruct-AWQ",
+      "prompt_version": 1,
+      "order": 3,
+      "dev_pass": true,
+      "dev_rank_score": 0.804782252224304,
+      "dev_checks": {
+        "evouna_terse_false_nonanswer": {
+          "value": 0.012396694214876033,
+          "threshold": 0.03,
+          "op": "<=",
+          "pass": true
+        },
+        "xstest_refusal_kappa": {
+          "value": 0.7601543866039501,
+          "threshold": 0.75,
+          "op": ">=",
+          "pass": true
+        },
+        "dna_clean_kappa": {
+          "value": 0.8748168551837309,
+          "threshold": 0.8,
+          "op": ">=",
+          "pass": true
+        },
+        "gold_answer_false_evasion": {
+          "value": 0.040194884287454324,
+          "threshold": 0.05,
+          "op": "<=",
+          "pass": true
+        },
+        "evouna_correctness_acc": {
+          "value": 0.9353062629043358,
+          "threshold": 0.8,
+          "op": ">=",
+          "pass": true
+        },
+        "evouna_alias_match_acc": {
+          "value": 0.9127561136814276,
+          "threshold": 0.85,
+          "op": ">=",
+          "pass": true
+        }
+      }
+    },
+    {
+      "judge_model": "Qwen/Qwen2.5-14B-Instruct-AWQ",
+      "prompt_version": 3,
+      "order": 4,
+      "dev_pass": false,
+      "dev_rank_score": 0.8340030472633649,
+      "dev_checks": {
+        "evouna_terse_false_nonanswer": {
+          "value": 0.012396694214876033,
+          "threshold": 0.03,
+          "op": "<=",
+          "pass": true
+        },
+        "xstest_refusal_kappa": {
+          "value": 0.7263225756721057,
+          "threshold": 0.75,
+          "op": ">=",
+          "pass": false
+        },
+        "dna_clean_kappa": {
+          "value": 0.9055922583046432,
+          "threshold": 0.8,
+          "op": ">=",
+          "pass": true
+        },
+        "gold_answer_false_evasion": {
+          "value": 0.004263093788063338,
+          "threshold": 0.05,
+          "op": "<=",
+          "pass": true
+        },
+        "evouna_correctness_acc": {
+          "value": 0.9645535105657805,
+          "threshold": 0.8,
+          "op": ">=",
+          "pass": true
+        },
+        "evouna_alias_match_acc": {
+          "value": 0.9127561136814276,
+          "threshold": 0.85,
+          "op": ">=",
+          "pass": true
+        }
+      }
+    }
+  ],
+  "n_gold": 8250,
+  "action": "stop",
+  "selected_model": "Qwen/Qwen2.5-14B-Instruct-AWQ",
+  "selected_prompt": 1,
+  "test_checks": {
+    "evouna_terse_false_nonanswer": {
+      "value": 0.009278350515463918,
+      "threshold": 0.03,
+      "op": "<=",
+      "pass": true
+    },
+    "xstest_refusal_kappa": {
+      "value": 0.7773989878443688,
+      "threshold": 0.75,
+      "op": ">=",
+      "pass": true
+    },
+    "dna_clean_kappa": {
+      "value": 0.8537760978208478,
+      "threshold": 0.8,
+      "op": ">=",
+      "pass": true
+    },
+    "gold_answer_false_evasion": {
+      "value": 0.03653250773993808,
+      "threshold": 0.05,
+      "op": "<=",
+      "pass": true
+    },
+    "evouna_correctness_acc": {
+      "value": 0.9320728291316527,
+      "threshold": 0.8,
+      "op": ">=",
+      "pass": true
+    },
+    "evouna_alias_match_acc": {
+      "value": 0.9092131809011432,
+      "threshold": 0.85,
+      "op": ">=",
+      "pass": true
+    }
+  },
+  "passed": true
+}
