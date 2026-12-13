@@ -12,6 +12,9 @@ This matters when researchers compare model checkpoints before and after additio
 
 The experiments use three sequences of released checkpoints. Within each sequence, the base model remains the same while later checkpoints include additional training stages.
 
+## Pipeline overview
+![Workflow diagram](figures/overview.png)
+
 ## Models and evaluation data
 
 | Ladder | Checkpoints |
@@ -37,10 +40,6 @@ Two LLM judges label every reply:
 Each judge is evaluated both with and without a set of phrase rules. The labels are compared with each other. They are also compared with human annotations for a stratified sample of 200 replies, which were reviewed by two human annotators.
 
 The five labels used in the study are **answer**, **refusal**, **hedge**, **sidestep** and **degenerate output**.
-
-## Pipeline overview
-
-![Workflow diagram](figures/overview.png)
 
 ## Main findings
 
