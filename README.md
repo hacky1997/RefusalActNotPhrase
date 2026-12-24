@@ -144,24 +144,24 @@ Download the experiment run into the `data/` folder at the repository root, or s
 Create the annotation sample and workbooks:
 
 ```bash
-python annotation/sampling/pools.py
-python annotation/sampling/sample.py
-python annotation/sampling/build_sheets.py
+python annotation/scripts/pools.py
+python annotation/scripts/sample.py
+python annotation/scripts/build_sheets.py
 ```
 
 The sampling script uses seed `20261128`.
 
-Two annotators should complete the workbook independently, following `annotation/guidelines.md`. Then calculate their agreement and prepare the adjudication file:
+Two annotators should complete the workbook independently, following the Instructions sheet in the workbook. Then calculate their agreement and prepare the adjudication file:
 
 ```bash
 cd annotation
-python score_annotations.py agreement data/annotator_A.xlsx data/annotator_B.xlsx
+python score_annotations.py agreement Annotation_Annotator_A.xlsx Annotation_Annotator_B.xlsx
 ```
 
-Resolve the rows in `results/adjudication_template.xlsx` together and save the completed file as `data/adjudication.xlsx`. Then score the annotations:
+Resolve the rows in `Adjudication.xlsx` together and save the file. Then score the annotations:
 
 ```bash
-python score_annotations.py score data/annotator_A.xlsx data/annotator_B.xlsx data/adjudication.xlsx
+python score_annotations.py score Annotation_Annotator_A.xlsx Annotation_Annotator_B.xlsx Adjudication.xlsx
 ```
 
 ### 7. Recreate the paper figures
@@ -176,7 +176,7 @@ This redraws Figures 1 and 2 and saves them in `figures/`.
 
 ### Checking the reported numbers without rerunning the experiments
 
-The files in `results/metrics/` and `annotation/results/` contain the results used in the paper. To check the human annotation results, run the `score` command from Step 6 on the released workbooks. You do not need to generate the model replies or train the models again to inspect these saved results.
+The files in `results/metrics/` and `annotation/` contain the results used in the paper. To check the human annotation results, run the `score` command from Step 6 on the released workbooks. You do not need to generate the model replies or train the models again to inspect these saved results.
 
 ## Repository layout
 
@@ -201,7 +201,7 @@ The following files contain the results used for the corresponding parts of the 
 | Figure 2 (`figures/fig_agreement.png`), agreement within item subsets | `results/metrics/robust3_agreement_within_subset.csv` |
 | Section 4.2, strict marker and truncation counts | `results/metrics/robust4_marker_sensitivity.csv`, `results/metrics/robust4_truncation.csv` |
 | Table 2, QEvasion | `results/metrics/robust2_qevasion_test.csv` |
-| Table 3, human labels | `annotation/results/annotation_results.csv`, `annotation/results/inter_annotator_agreement.csv` |
+| Table 3, human labels | `annotation/annotation_results.csv`, `annotation/inter_annotator_agreement.csv` |
 | Table 4, acceptance criteria | `results/metrics/judge_gate.json`, `results/metrics/robust_judge2_gold.csv` |
 | Table 5, SFT-to-DPO transitions | `results/metrics/robust2_transitions_by_judge.csv` |
 
@@ -213,9 +213,9 @@ silence_as_signal/stage_ladders_v1/20261125_145540_93747b/
 
 ## Human annotation procedure
 
-The human annotators were shown only the question and the model's reply. They were not given `annotation/data/sample_key.csv`, the file that links each reply to its checkpoint, stratum and automatic labels.
+The human annotators were shown only the question and the model's reply. They were not given `annotation/KEY_private_do_not_share.csv`, the file that links each reply to its checkpoint, stratum and automatic labels.
 
-The annotation process was planned in advance and recorded in `annotation/analysis_plan.md`. Appendix B of the paper describes how the annotation was carried out, including the ways the final procedure differed from the original plan.
+The annotation process was planned in advance and recorded in `annotation/ANALYSIS_PLAN.md`. Appendix B of the paper describes how the annotation was carried out, including the ways the final procedure differed from the original plan.
 
 ## Licence and data terms
 
