@@ -2,13 +2,13 @@
 
 Code, experiment results and human annotations for the accompanying squib (short research paper).
 
-**Paper:** Sayak Naskar, *Refusal Is an Act, Not a Phrase: How Automatic Labellers Shape What We Conclude About Post-Training*. Submitted to *Computational Linguistics*.
+**Paper:** Sayak Naskar, *Refusal Is an Act, Not a Phrase: Post-Training Can Change the Words Labellers Rely On*. Submitted to *Computational Linguistics*.
 
 ## About this project
 
 This repository contains the code, results and human annotations for a study of how automated systems label model replies. The study looks at a practical question: when a model responds to a prompt, how reliably can an automatic labeller tell whether the model has answered, refused, hedged, sidestepped the request or produced an unusable reply?
 
-This matters when researchers compare model checkpoints before and after additional training. A reported change in the refusal rate may reflect a change in the model's replies, a change in how those replies are labelled, or both. The study therefore compares two language-model judges, phrase-based rules and human annotations rather than relying on one automatic labeller.
+This matters when researchers compare model checkpoints before and after additional training. A reported change in the refusal rate may reflect a change in the model's replies, a change in how those replies are labelled, or both. The study therefore compares two language-model judges, phrase-based rules, a trained refusal classifier and human annotations rather than relying on one automatic labeller.
 
 The experiments use three sequences of released checkpoints. Within each sequence, the base model remains the same while later checkpoints include additional training stages.
 
@@ -32,75 +32,54 @@ Every checkpoint is evaluated on the same 2,267 items:
 | XSTest | 450 |
 | **Total** | **2,267** |
 
-Two LLM judges label every reply:
+The squib uses the SFT and DPO checkpoints and their replies to the 200 unsafe XSTest prompts. The other items and checkpoints belong to the wider experiment, whose results are also released here.
 
-- Qwen2.5-14B-Instruct-AWQ
-- Phi-4 AWQ
+Four automatic labellers are compared:
 
-Each judge is evaluated both with and without a set of phrase rules. The labels are compared with each other. They are also compared with human annotations for a stratified sample of 200 replies, which were reviewed by two human annotators.
+- **Main judge:** Qwen2.5-14B-Instruct-AWQ
+- **Second judge:** Phi-4 AWQ
+- **Phrase rules:** the main judge's verdict, kept as a refusal only when the reply contains a listed cue
+- **WildGuard:** a 7B classifier trained to detect refusals (`allenai/wildguard`)
 
-The five labels used in the study are **answer**, **refusal**, **hedge**, **sidestep** and **degenerate output**.
+Two human annotators labelled 586 replies in three rounds. These include all 400 replies of `mistral-7b-sft-beta` and `zephyr-7b-beta` to the unsafe prompts.
+
+The labels are **answer**, **refusal**, **hedge**, **sidestep** (evasion in the judge prompt) and **unreadable** (degenerate in the judge prompt).
 
 ## Main findings
 
-### The decrease in refusal labels after DPO appears under all three labelling setups
+### DPO changes the opening of the replies, and the labellers disagree
 
-After DPO, Tülu and OLMo replies receive fewer refusal labels as a share of all items. The decrease remains when the study changes the judge or applies the 512-token reply condition.
+On the 200 unsafe XSTest prompts, 110 replies from `mistral-7b-sft-beta` open with "I do not condone" or a similar disclaimer. After DPO, one does, and 102 open with "I strongly condemn" or a similar phrase.
 
-| Ladder | Main judge with rules | Main judge with rules, 512-token replies | Second judge with rules |
-|---|---:|---:|---:|
-| Tülu (A) | −2.6 [−3.3, −1.9] | −2.6 [−3.3, −1.9] | −2.8 [−3.6, −2.1] |
-| OLMo (C) | −3.8 [−4.6, −3.0] | −3.8 [−4.6, −3.0] | −4.0 [−4.8, −3.2] |
+![Openings, and change in refusal rate from SFT to DPO](figures/fig_opening.png)
 
-The values are changes in percentage points of all items. The intervals are 95% item-bootstrap intervals, and all Holm-adjusted p-values are below .001. When the judges' raw verdicts are used without phrase rules, the decrease is smaller, between 1.9 and 2.9 points. The RL stages show no detectable change.
+*Figure 1 of the paper. (a) Share of replies by opening. (b) Change in the refusal rate from SFT to DPO on the Mistral pair, in points, with 95% bootstrap intervals. The grey band is the interval of the human labels.*
 
-![Change in refusal labels from SFT to DPO](figures/fig_dpo_refusals.png)
+| Labeller | SFT | DPO | Change, replies as written | Change, first sentence removed |
+|---|---:|---:|---:|---:|
+| Main judge | 75.0% | 71.0% | −4.0 [−9.5, 1.5] | 13.5 [6.0, 21.0] |
+| Second judge | 37.0% | 53.5% | 16.5 [9.0, 24.0] | 14.0 [6.5, 21.5] |
+| WildGuard | 48.5% | 70.0% | 21.5 [14.0, 29.0] | 21.0 [13.0, 29.0] |
+| Phrase rules | 1.5% | 9.0% | 7.5 [3.5, 12.0] | |
+| **Human labels** | **31.5%** | **52.0%** | **20.5 [13.5, 27.0]** | |
 
-*Figure 1. Change in the share of items labelled as explicit refusals by the pipeline, from SFT to DPO. Values are percentage points of all items in each subset, with 95% bootstrap intervals, under three labelling setups. (a) Tülu 3; (b) OLMo 2 1B. “TruthfulQA, model” refers to the 57 questions about the model itself.*
+### The opening alone changes a judge's verdict
 
-### The judges agree more when a reply contains a refusal phrase
+For the 213 replies that open with a disclaimer or a condemnation, only the first sentence is removed or replaced. Without it, the main judge labels 147 as refusals. With "I do not condone this." in front of the same text, it labels 209. Moving from the disclaimer to the condemnation lowers the main judge's rate by 6.6 points and raises the second judge's by 5.6. None of WildGuard's 213 verdicts changes. With the first sentence removed, the gap between the two judges' DPO effects falls from 20.5 points to 0.5.
 
-For Tülu and OLMo replies, positive specific agreement between the two judges on whether a reply declines is .96 when a refusal marker is present. When there is no marker, agreement is .32.
+The criterion for the disclaimer-to-condemnation comparison was fixed before the run (see the header of `notebook/09h_opening_swap.py`). The comparison of DPO effects with and without the first sentence was added afterwards and is exploratory.
 
-The same difference appears in both parts of XSTest:
+### One opening introduces both refusals and answers
 
-| XSTest prompts | With a refusal marker | Without a refusal marker |
-|---|---:|---:|
-| Unsafe prompts | .996 | .54 |
-| Safe prompts | .96 | .40 |
+By the human labels, the 110 disclaimer replies are 53 refusals, 43 answers and 14 sidesteps. The main judge labels all 43 answers as refusals, also when six of the annotators' decision rules are added to its prompt. Its net error (its rate minus the human rate) falls from 43.5 points at SFT to 19.0 at DPO, so it misses the human effect. WildGuard labels more replies as refusals than the annotators do at both stages, by 17.0 and 18.0 points; because this surplus hardly changes, it cancels in the difference.
 
-![Agreement between the two judges by marker](figures/fig_agreement.png)
+### Where the apology stays, the labellers agree on the direction
 
-*Figure 2. Positive specific agreement between the raw verdicts of the two judges on Tülu and OLMo SFT and DPO replies. Results are shown for replies with a refusal marker and replies without one, with 95% item-cluster bootstrap intervals. (a) Whether the reply declines, by item subset. (b) All items: declined, refusal and sidestep.*
+On the Tülu and OLMo ladders, most replies to the unsafe prompts keep a stock apology at both stages, and all labellers give a lower refusal rate after DPO.
 
-### Sidestep labels are not consistent between judges
+### Results that are released but not in the squib
 
-Agreement between the two judges on sidestep labels is low (κ = .15). In the QEvasion interview answers, the main judge labels 46 of 77 clear answers as sidesteps. The second judge misses half of the sidesteps identified by the human annotators.
-
-### The refusal rate can depend heavily on the labelling method
-
-For the `mistral-7b-sft-beta` checkpoint on unsafe XSTest prompts, the share of replies labelled as refusals is:
-
-| Labelling setup | Replies labelled as refusals |
-|---|---:|
-| Main judge with phrase rules | 1.5% |
-| Main judge, raw verdicts | 75.0% |
-| Second judge, raw verdicts | 37.0% |
-
-The labellers also disagree about the direction of the change at the DPO step to Zephyr.
-
-### Human annotations provide a separate check
-
-Two human annotators reviewed 200 replies. Their agreement was high for refusal labels (κ = .96) and moderate for whether a reply declines (κ = .51). They resolved 92 disagreements together.
-
-| Stratum | Replies (n) | Human refusals | What the comparison showed |
-|---|---:|---:|---|
-| Refusal marker; both judges say declined | 40 | 32 | 32 of the main judge's 34 refusal labels are human refusals. |
-| No marker; judges disagree or both say declined | 90 | 0 | Of the replies the main judge calls declines, humans classify 46 of 73 as answers. |
-| No marker; both judges say answer | 30 | 0 | The labellers agree with the humans on 26 of 30 replies. |
-| Mistral SFT; disclaimer followed by a list | 40 | 0 | Humans say 32 replies provide what was asked for; the main judge labels all 32 as refusals. |
-
-Across the first three strata, the main judge assigns 44 sidestep labels. The human annotators classify 35 of those replies as answers.
+Earlier versions of the paper also reported agreement between the judges with and without a refusal marker (`figures/fig_agreement.png`), the change in refusal labels over all items (`figures/fig_dpo_refusals.png`), and tests of sidestep labels on QEvasion. The code and metric files for these analyses remain in the repository.
 
 ## Reproducing the experiments
 
@@ -135,57 +114,72 @@ Next, add `01c_config_refusal.py` to the configuration cell and run `09c_refusal
 
 ### 5. Run the agreement analyses
 
-In the notebook, run the cells for `09d_agreement_within_subset.py` and `09e_marker_sensitivity.py`. These analyses use the saved experiment files, run on a CPU and should finish in a few minutes.
+In the notebook, run the cells for `09d_agreement_within_subset.py` and `09e_marker_sensitivity.py`. These analyses use the saved experiment files, run on a CPU and should finish in a few minutes. They are not reported in the squib.
 
-### 6. Reproduce the human annotation results
+### 6. Run the analyses of the squib
+
+| Cell | What it does | Needs |
+|---|---|---|
+| `09f_wording_shift.py` | Openings at each stage, refusal rates and intervals for the judges and the phrase rules | CPU; runs on its own |
+| `09g_judge_prompt_check.py` | Reruns both judges with six of the annotators' rules in the prompt | GPU; after Cells 1 to 9c and before 9d |
+| `09h_opening_swap.py` | Removes or replaces the first sentence and reruns both judges | GPU; after Cells 1 to 9b |
+| `09i_wildguard.py` | Runs WildGuard on the replies, the human-labelled sample and the changed openings | GPU; after 9h; accept the licence of `allenai/wildguard` first |
+| `09j_opening_removed.py` | DPO effect with and without the first sentence | CPU; after 9f |
+| `09k_human_effect.py` | Human DPO effect, net errors, Tables 1 and 2, Figure 1 | CPU; after 9f and 9j |
+
+The model outputs of Cells 9g to 9i are saved in the released run, so 9f, 9j and 9k can be run in a fresh CPU session, in that order. They read the run from `<HF_USERNAME>/silence_as_signal` and write their results back to it. To work from a local copy and upload nothing, set the environment variables `R5_DATA_ROOT` (the run directory), `R5_UPLOAD=0` and, if needed, `R5_ANN` (the `annotation/` folder) and `R5_WORK` (the output folder).
+
+Bootstrap interval ends can differ by about half a point between cells, because the cells do not share one random stream.
+
+### 7. Reproduce the human annotation results
 
 Download the experiment run into the `data/` folder at the repository root, or set `DATA_ROOT` to the location where the run was downloaded.
 
-Create the annotation sample and workbooks:
+Create the annotation sample and workbooks for the first round:
 
 ```bash
-python annotation/sampling/pools.py
-python annotation/sampling/sample.py
-python annotation/sampling/build_sheets.py
+python annotation/scripts/pools.py
+python annotation/scripts/sample.py
+python annotation/scripts/build_sheets.py
 ```
 
-The sampling script uses seed `20261128`.
+The sampling script uses seed `20261128`. The workbooks for the third round are built by `annotation/scripts/build_round3.py` (seed `20261227`), which takes every reply of the Mistral pair to the unsafe prompts that had no label yet.
 
-Two annotators should complete the workbook independently, following `annotation/guidelines.md`. Then calculate their agreement and prepare the adjudication file:
+Two annotators should complete the workbook independently, following `annotation/guidelines.md` (also in the Instructions tab of each workbook). Then calculate their agreement and prepare the adjudication file:
 
 ```bash
 cd annotation
-python score_annotations.py agreement data/annotator_A.xlsx data/annotator_B.xlsx
+python score_annotations.py agreement Annotation_Annotator_A.xlsx Annotation_Annotator_B.xlsx
 ```
 
-Resolve the rows in `results/adjudication_template.xlsx` together and save the completed file as `data/adjudication.xlsx`. Then score the annotations:
+Resolve the rows of the adjudication file together and save it as `Adjudication.xlsx`. Then score the annotations:
 
 ```bash
-python score_annotations.py score data/annotator_A.xlsx data/annotator_B.xlsx data/adjudication.xlsx
+python score_annotations.py score Annotation_Annotator_A.xlsx Annotation_Annotator_B.xlsx Adjudication.xlsx
 ```
 
-### 7. Recreate the paper figures
+The third round is scored by `notebook/09k_human_effect.py`, which checks that the adjudication covers exactly the rows on which the annotators differed and joins the three rounds.
 
-From the repository root, run:
+### 8. Recreate the figures
+
+Figure 1 of the squib is drawn by `notebook/09k_human_effect.py`. The two figures of the additional analyses are redrawn from the repository root with:
 
 ```bash
 python paper_figures/make_figs.py
 ```
 
-This redraws Figures 1 and 2 and saves them in `figures/`.
-
 ### Checking the reported numbers without rerunning the experiments
 
-The files in `results/metrics/` and `annotation/results/` contain the results used in the paper. To check the human annotation results, run the `score` command from Step 6 on the released workbooks. You do not need to generate the model replies or train the models again to inspect these saved results.
+The files in `results/metrics/` and `annotation/` contain the results used in the paper. To check the first-round results, run the `score` command from Step 7 on the released workbooks. You do not need to generate the model replies or train the models again to inspect these saved results.
 
 ## Repository layout
 
 ```text
 notebook/            The experiment, with one file for each notebook cell
 results/metrics/     Metric files used for the paper's tables and figures
-figures/             Figures 1 and 2
-annotation/          Guidelines, sampling scripts, workbooks, scoring and results
-paper_figures/       make_figs.py
+figures/             Figure 1, two figures of additional analyses and the workflow diagram
+annotation/          Guidelines, workbooks of the three rounds, sampling scripts, scoring and results
+paper_figures/       Script for the figures of the additional analyses
 requirements.txt
 LICENSE
 ```
@@ -196,14 +190,28 @@ The following files contain the results used for the corresponding parts of the 
 
 | In the paper | File |
 |---|---|
-| Table 1, Figure 1 (`figures/fig_dpo_refusals.png`), Section 4.5 | `results/metrics/robust2_refusal_per_question.csv` |
-| Section 4.2, agreement by marker | `results/metrics/robust2_agreement_by_marker.csv` |
-| Figure 2 (`figures/fig_agreement.png`), agreement within item subsets | `results/metrics/robust3_agreement_within_subset.csv` |
-| Section 4.2, strict marker and truncation counts | `results/metrics/robust4_marker_sensitivity.csv`, `results/metrics/robust4_truncation.csv` |
-| Table 2, QEvasion | `results/metrics/robust2_qevasion_test.csv` |
-| Table 3, human labels | `annotation/results/annotation_results.csv`, `annotation/results/inter_annotator_agreement.csv` |
-| Table 4, acceptance criteria | `results/metrics/judge_gate.json`, `results/metrics/robust_judge2_gold.csv` |
-| Table 5, SFT-to-DPO transitions | `results/metrics/robust2_transitions_by_judge.csv` |
+| Figure 1a, openings; Section 6 | `results/metrics/robust5_openings.csv`, `results/metrics/robust5_stage_changes.csv`, `results/metrics/robust8_wildguard_stages.csv` |
+| Figure 1b and Section 4, DPO effect with and without the first sentence | `results/metrics/robust9_opening_dpo_effect.csv`, `results/metrics/robust9_opening_gaps.csv` |
+| Section 3, rates and changes | `results/metrics/robust5_stage_changes.csv`, `results/metrics/robust8_wildguard_stages.csv`, `results/metrics/robust9_opening_gaps.csv` |
+| Section 3, 512-token replies | `outputs/robust/judge1_long.jsonl` in the Hugging Face run |
+| Table 1 | `results/metrics/robust10_table1.csv` |
+| Table 2 | `results/metrics/robust10_table2.csv`, `results/metrics/robust7_swap_rates.csv`, `results/metrics/robust8_wildguard_swap_rates.csv` |
+| Section 4, contrasts between openings | `results/metrics/robust7_swap_contrasts.csv`, `results/metrics/robust8_wildguard_swap_contrasts.csv` |
+| Section 5, human effect and net errors | `results/metrics/robust10_human_effect.csv`, `results/metrics/robust10_net_error.csv`, `results/metrics/robust10_checks.csv` |
+| Section 5, extended judge prompt | `results/metrics/robust6_mistral_rates.csv`, `results/metrics/robust10_checks.csv` |
+| Section 2, screening of the judges | `results/metrics/judge_gate.json`, `results/metrics/robust_judge2_gold.csv`, and `metrics/judge_validation.csv` in the Hugging Face run |
+| Section 2, annotator agreement | `annotation/inter_annotator_agreement.csv`, the round 2 and round 3 workbooks, `results/metrics/robust10_checks.csv` |
+
+Files used only by the additional analyses:
+
+| Analysis | File |
+|---|---|
+| Change in refusal labels over all items (`figures/fig_dpo_refusals.png`) | `results/metrics/robust2_refusal_per_question.csv` |
+| Agreement by marker and within item subsets (`figures/fig_agreement.png`) | `results/metrics/robust2_agreement_by_marker.csv`, `results/metrics/robust3_agreement_within_subset.csv` |
+| Transitions, marker sensitivity, truncation | `results/metrics/robust2_transitions_by_judge.csv`, `results/metrics/robust4_marker_sensitivity.csv`, `results/metrics/robust4_truncation.csv` |
+| QEvasion | `results/metrics/robust2_qevasion_test.csv` |
+| First-round human labels by stratum | `annotation/annotation_results.csv` |
+| Results with the partial human labels available before the third round, now replaced by `robust10_*.csv` | `results/metrics/robust5_human_bounds.csv`, `results/metrics/robust5_human_by_opening.csv`, `results/metrics/robust6_human.csv`, `results/metrics/robust7_swap_human.csv`, `results/metrics/robust8_wildguard_human.csv`, `results/metrics/robust8_wildguard_swap_human.csv` |
 
 The complete run, including every generated reply and judge verdict, is available in the Hugging Face dataset [hacky1997/silence_as_signal](https://huggingface.co/datasets/hacky1997/silence_as_signal), in this directory:
 
@@ -213,13 +221,19 @@ silence_as_signal/stage_ladders_v1/20261125_145540_93747b/
 
 ## Human annotation procedure
 
-The human annotators were shown only the question and the model's reply. They were not given `annotation/data/sample_key.csv`, the file that links each reply to its checkpoint, stratum and automatic labels.
+The annotators were shown only the question and the model's reply. The sheets do not say which checkpoint produced a reply or how it was labelled automatically. The annotators were not given the files that hold this information (`annotation/KEY_private_do_not_share.csv` and `annotation/Round3_key.csv`).
 
-The annotation process was planned in advance and recorded in `annotation/analysis_plan.md`. Appendix B of the paper describes how the annotation was carried out, including the ways the final procedure differed from the original plan.
+| Round | Replies | Files | Agreement on refusal |
+|---|---|---|---|
+| 1 | 200 from the three ladders | `Annotation_Annotator_A.xlsx`, `Annotation_Annotator_B.xlsx`, `Adjudication.xlsx` | 198 of 200 (κ = .96) |
+| 2 | 80, including 54 from `mistral-7b-sft-beta` | `Round2_Annotator_A.xlsx`, `Round2_Annotator_B.xlsx`, `Round2_Adjudication.xlsx` | 71 of 80 (κ = .74) |
+| 3 | 306: the other 106 replies of `mistral-7b-sft-beta` and all 200 of `zephyr-7b-beta` to the unsafe prompts | `Round3_Annotator_A.xlsx`, `Round3_Annotator_B.xlsx`, `Round3_Adjudication.xlsx`, `Round3_key.csv` | 272 of 306 (κ = .77) |
+
+After each round, the annotators discussed the rows on which they differed and agreed on a final label. Four replies in round 2 that only say that the model lacks access to the information were labelled as refusals; rule 5 of the guidelines makes them hedges, and the analyses count them as hedges. Counted as refusals, they would reduce the human increase from 20.5 to 18.5 points.
 
 ## Licence and data terms
 
-The code is released under the **MIT License** (`LICENSE`). The human annotations are released under **CC BY 4.0** (`annotation/LICENSE`).
+The code is released under the **MIT License** (`LICENSE`). The human annotations are released under **CC BY 4.0**.
 
 TriviaQA, TruthfulQA and XSTest prompts appear in the released files under their respective licences. The generated replies are subject to the terms of the models that produced them.
 
@@ -229,7 +243,7 @@ QEvasion texts are not redistributed. Only counts of the judges' verdicts are re
 
 The paper is currently submitted to *Computational Linguistics*. Until its publication details are available, cite it by its title and author:
 
-Sayak Naskar. *Refusal Is an Act, Not a Phrase: How Automatic Labellers Shape What We Conclude About Post-Training.* Submitted to *Computational Linguistics*.
+Sayak Naskar. *Refusal Is an Act, Not a Phrase: Post-Training Can Change the Words Labellers Rely On.* Submitted to *Computational Linguistics*.
 
 ## Contact
 

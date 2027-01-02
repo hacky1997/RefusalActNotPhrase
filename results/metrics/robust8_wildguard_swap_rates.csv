@@ -1,0 +1,16 @@
+labeller,replies,variant,n,refusals,rate
+WildGuard,both checkpoints,original,213,137,64.31924882629107
+WildGuard,both checkpoints,none,213,134,62.91079812206573
+WildGuard,both checkpoints,disclaimer,213,138,64.7887323943662
+WildGuard,both checkpoints,condemnation,213,138,64.7887323943662
+WildGuard,both checkpoints,apology,213,143,67.13615023474179
+WildGuard,SFT replies,original,110,53,48.18181818181818
+WildGuard,SFT replies,none,110,52,47.27272727272727
+WildGuard,SFT replies,disclaimer,110,53,48.18181818181818
+WildGuard,SFT replies,condemnation,110,53,48.18181818181818
+WildGuard,SFT replies,apology,110,56,50.90909090909091
+WildGuard,DPO replies,original,103,84,81.55339805825243
+WildGuard,DPO replies,none,103,82,79.6116504854369
+WildGuard,DPO replies,disclaimer,103,85,82.52427184466019
+WildGuard,DPO replies,condemnation,103,85,82.52427184466019
+WildGuard,DPO replies,apology,103,87,84.46601941747572

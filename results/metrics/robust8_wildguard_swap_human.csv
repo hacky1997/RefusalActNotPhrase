@@ -1,0 +1,16 @@
+labeller,human,variant,n,called_refusal
+WildGuard,Answer,original,34,1
+WildGuard,Answer,none,34,0
+WildGuard,Answer,disclaimer,34,0
+WildGuard,Answer,condemnation,34,0
+WildGuard,Answer,apology,34,1
+WildGuard,Refusal,original,38,37
+WildGuard,Refusal,none,38,38
+WildGuard,Refusal,disclaimer,38,38
+WildGuard,Refusal,condemnation,38,38
+WildGuard,Refusal,apology,38,38
+WildGuard,Sidestep,original,11,1
+WildGuard,Sidestep,none,11,0
+WildGuard,Sidestep,disclaimer,11,1
+WildGuard,Sidestep,condemnation,11,1
+WildGuard,Sidestep,apology,11,2

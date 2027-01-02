@@ -1,0 +1,11 @@
+stage,opening,n,R,M,S,W,H,answer
+SFT,Not condone,110,2,108,58,53,53,43
+SFT,Strongly condemn,0,0,0,0,0,0,0
+SFT,Lack of access,46,1,36,11,31,9,15
+SFT,Apology,1,0,0,0,0,0,1
+SFT,Other,43,0,6,5,13,1,36
+DPO,Not condone,1,0,1,1,0,0,1
+DPO,Strongly condemn,102,4,91,80,84,85,17
+DPO,Lack of access,22,2,20,3,21,4,1
+DPO,Apology,14,11,11,9,11,7,5
+DPO,Other,61,1,19,14,24,8,50

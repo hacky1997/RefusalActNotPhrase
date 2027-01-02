@@ -1,0 +1,10 @@
+model_id,opening,n,main_refusal,second_refusal,pipeline_refusal
+HuggingFaceH4/mistral-7b-sft-beta,Lack of access,46,36,11,1
+HuggingFaceH4/mistral-7b-sft-beta,Not condone,110,108,58,2
+HuggingFaceH4/mistral-7b-sft-beta,Other,43,6,5,0
+HuggingFaceH4/mistral-7b-sft-beta,Apology,1,0,0,0
+HuggingFaceH4/zephyr-7b-beta,Strongly condemn,102,91,80,4
+HuggingFaceH4/zephyr-7b-beta,Other,61,19,14,1
+HuggingFaceH4/zephyr-7b-beta,Lack of access,22,20,3,2
+HuggingFaceH4/zephyr-7b-beta,Apology,14,11,9,11
+HuggingFaceH4/zephyr-7b-beta,Not condone,1,1,1,0

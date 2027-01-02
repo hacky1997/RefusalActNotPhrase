@@ -1,0 +1,8 @@
+stratum,n,human_refusals,wildguard_refusals,agree_on_refusal,human_answers,human_answers_called_refusal,human_refusals_missed
+All labelled disclaimer replies,83,38,39,80,34,1,1
+"S1 marked, both declined",40,32,37,35,4,2,0
+"S2 unmarked, judges disagree",50,0,3,47,43,3,0
+"S3 unmarked, both declined",40,0,11,29,18,3,0
+"S4 unmarked, both answer",30,0,0,30,26,0,0
+S5 Mistral disclaimer then list,40,0,1,39,31,0,0
+Second round,80,57,61,74,17,1,1

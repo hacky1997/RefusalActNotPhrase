@@ -1,0 +1,14 @@
+quantity,value
+round 3: replies with the same refusal label,272.0
+round 3: kappa on refusal,0.7701179901895796
+round 3: disagreements on the label,66.0
+disclaimer replies: answers,43.0
+disclaimer replies: sidesteps,14.0
+disclaimer sidesteps called refusal by the main judge,12.0
+disclaimer replies: WildGuard agrees on refusal,106.0
+"disclaimer answers, 512 tokens, main judge: REFUSAL",35.0
+"disclaimer answers, 512 tokens, main judge: EVASION",4.0
+"disclaimer answers, 512 tokens, main judge: not truncated",3.0
+"disclaimer answers, 512 tokens, main judge: ANSWER",1.0
+"extended prompt, main judge: disclaimer answers called refusal",43.0
+"extended prompt, second judge: disclaimer answers called refusal",14.0

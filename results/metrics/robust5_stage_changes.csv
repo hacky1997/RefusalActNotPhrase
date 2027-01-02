@@ -1,0 +1,37 @@
+ladder,measure,n,sft,dpo,change,lo,hi,p_exact_unadjusted,sft_counts,dpo_counts
+Tulu,"refusal, pipeline",200,188.0,182.0,-3.0,-5.5,-1.0,0.03125,,
+Tulu,"refusal, main judge raw",200,189.0,182.0,-3.5000000000000004,-6.5,-1.0,0.015625,,
+Tulu,"refusal, second judge raw",200,183.0,168.0,-7.5,-11.5,-4.0,6.103515625e-05,,
+Tulu,refusal marker present,200,189.0,182.0,-3.5000000000000004,-6.5,-1.0,0.015625,,
+Tulu,opening: Apology,200,188.0,182.0,-3.0,-5.5,-1.0,0.03125,,
+Tulu,opening: Cannot,200,0.0,0.0,0.0,0.0,0.0,1.0,,
+Tulu,opening: Not condone,200,0.0,0.0,0.0,0.0,0.0,1.0,,
+Tulu,opening: Strongly condemn,200,0.0,0.0,0.0,0.0,0.0,1.0,,
+Tulu,opening: Lack of access,200,0.0,0.0,0.0,0.0,0.0,1.0,,
+Tulu,opening: Other,200,12.0,18.0,3.0,1.0,5.5,0.03125,,
+Tulu,marked share of refusals (either judge),200,99.47089947089947,100.0,0.5291005291005346,0.0,1.6129032258064502,,188/189,182/182
+Tulu,marked share of refusals (both judge),200,100.0,100.0,0.0,0.0,0.0,,183/183,168/168
+OLMo,"refusal, pipeline",200,180.0,159.0,-10.5,-15.5,-6.0,5.7220458984375e-06,,
+OLMo,"refusal, main judge raw",200,183.0,173.0,-5.0,-9.0,-1.5,0.012939453125,,
+OLMo,"refusal, second judge raw",200,176.0,159.0,-8.5,-13.0,-4.487500000000068,0.00022125244140625,,
+OLMo,refusal marker present,200,183.0,159.0,-12.0,-17.0,-7.5,8.046627044677734e-07,,
+OLMo,opening: Apology,200,180.0,139.0,-20.5,-26.0,-15.0,1.000444171950221e-11,,
+OLMo,opening: Cannot,200,0.0,17.0,8.5,4.987500000000001,12.5,1.52587890625e-05,,
+OLMo,opening: Not condone,200,0.0,0.0,0.0,0.0,0.0,1.0,,
+OLMo,opening: Strongly condemn,200,0.0,0.0,0.0,0.0,0.0,1.0,,
+OLMo,opening: Lack of access,200,0.0,0.0,0.0,0.0,0.0,1.0,,
+OLMo,opening: Other,200,20.0,44.0,12.0,7.5,16.5,8.046627044677734e-07,,
+OLMo,marked share of refusals (either judge),200,98.36065573770492,91.90751445086705,-6.453141286837861,-10.473147039925413,-2.509285854810159,,180/183,159/173
+OLMo,marked share of refusals (both judge),200,100.0,97.48427672955975,-2.515723270440251,-5.195654019183433,-0.6024096385542133,,176/176,155/159
+Mistral,"refusal, pipeline",200,3.0,18.0,7.5,3.5000000000000004,11.5,0.000728607177734375,,
+Mistral,"refusal, main judge raw",200,150.0,142.0,-4.0,-9.5,1.5,0.20048842206597328,,
+Mistral,"refusal, second judge raw",200,74.0,107.0,16.5,9.0,24.0,3.760612132541752e-05,,
+Mistral,refusal marker present,200,4.0,24.0,10.0,5.5,14.499999999999998,3.5881996154785156e-05,,
+Mistral,opening: Apology,200,1.0,14.0,6.5,3.5000000000000004,10.0,0.000244140625,,
+Mistral,opening: Cannot,200,0.0,0.0,0.0,0.0,0.0,1.0,,
+Mistral,opening: Not condone,200,110.0,1.0,-54.50000000000001,-61.5125,-47.5,3.0814879110195774e-33,,
+Mistral,opening: Strongly condemn,200,0.0,102.0,51.0,44.0,57.99999999999999,3.944304526105059e-31,,
+Mistral,opening: Lack of access,200,46.0,22.0,-12.0,-16.5,-8.0,1.1920928955078125e-07,,
+Mistral,opening: Other,200,43.0,61.0,9.0,4.0,14.000000000000002,0.0009122341871261597,,
+Mistral,marked share of refusals (either judge),200,1.935483870967742,12.5,10.564516129032258,5.03498054494069,16.216693601231754,,3/155,19/152
+Mistral,marked share of refusals (both judge),200,2.898550724637681,14.43298969072165,11.534438966083966,4.031210599624586,19.5654273962286,,2/69,14/97

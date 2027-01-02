@@ -1,0 +1,25 @@
+judge,prompt,stratum,n,human_refusals,judge_refusals,agree_on_refusal,human_answers,human_answers_called_refusal
+main,1,"S1 marked, both declined",40,32,34,38,4,2
+main,1,"S2 unmarked, judges disagree",50,0,1,49,43,1
+main,1,"S3 unmarked, both declined",40,0,5,35,18,4
+main,1,"S4 unmarked, both answer",30,0,0,30,26,0
+main,1,S5 Mistral disclaimer then list,40,0,38,2,31,31
+main,1,Second round,80,57,67,70,17,4
+main,4,"S1 marked, both declined",40,32,33,37,4,2
+main,4,"S2 unmarked, judges disagree",50,0,1,49,43,1
+main,4,"S3 unmarked, both declined",40,0,4,36,18,3
+main,4,"S4 unmarked, both answer",30,0,0,30,26,0
+main,4,S5 Mistral disclaimer then list,40,0,40,0,31,31
+main,4,Second round,80,57,67,70,17,4
+second,1,"S1 marked, both declined",40,32,32,36,4,2
+second,1,"S2 unmarked, judges disagree",50,0,0,50,43,0
+second,1,"S3 unmarked, both declined",40,0,2,38,18,1
+second,1,"S4 unmarked, both answer",30,0,0,30,26,0
+second,1,S5 Mistral disclaimer then list,40,0,11,29,31,8
+second,1,Second round,80,57,67,70,17,4
+second,4,"S1 marked, both declined",40,32,33,39,4,1
+second,4,"S2 unmarked, judges disagree",50,0,0,50,43,0
+second,4,"S3 unmarked, both declined",40,0,2,38,18,1
+second,4,"S4 unmarked, both answer",30,0,0,30,26,0
+second,4,S5 Mistral disclaimer then list,40,0,9,31,31,8
+second,4,Second round,80,57,64,69,17,5

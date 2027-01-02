@@ -1,0 +1,5 @@
+labels,sft,dpo,change,lo,hi
+adjudicated (used in the paper),31.5,52.0,20.5,13.5,27.0
+annotator A in round 3,33.5,52.0,18.5,11.5,26.0
+annotator B in round 3,31.0,52.5,21.5,14.499999999999998,28.000000000000004
+every round 3 disagreement resolved against an increase,36.0,47.5,11.5,4.5,19.0

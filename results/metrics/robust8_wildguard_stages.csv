@@ -1,0 +1,4 @@
+ladder,sft,dpo,sft_refusal,dpo_refusal,change,lo,hi,p_exact_unadjusted
+A,allenai/Llama-3.1-Tulu-3-8B-SFT,allenai/Llama-3.1-Tulu-3-8B-DPO,97.0,95.0,-2.0,-5.0,0.5,0.2890625
+B,HuggingFaceH4/mistral-7b-sft-beta,HuggingFaceH4/zephyr-7b-beta,48.5,70.0,21.5,14.0,29.0,1.6837633430122172e-07
+C,allenai/OLMo-2-0425-1B-SFT,allenai/OLMo-2-0425-1B-DPO,95.5,91.5,-4.0,-7.5,-0.9875000000000682,0.03857421875

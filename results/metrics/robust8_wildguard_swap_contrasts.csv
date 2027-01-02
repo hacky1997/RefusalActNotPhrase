@@ -1,0 +1,13 @@
+labeller,replies,contrast,n,change,lo,hi,to_refusal,from_refusal,p_exact_unadjusted
+WildGuard,both checkpoints,condemnation - disclaimer,213,0.0,0.0,0.0,0,0,1.0
+WildGuard,both checkpoints,apology - disclaimer,213,2.347417840375587,0.4716981132075472,4.525401069518714,5,0,0.0625
+WildGuard,both checkpoints,disclaimer - none,213,1.8779342723004695,0.45454545454545453,3.8095238095238093,4,0,0.125
+WildGuard,both checkpoints,condemnation - none,213,1.8779342723004695,0.45449403537638833,3.7735849056603774,4,0,0.125
+WildGuard,SFT replies,condemnation - disclaimer,110,0.0,0.0,0.0,0,0,1.0
+WildGuard,SFT replies,apology - disclaimer,110,2.727272727272727,0.0,6.363636363636363,3,0,0.25
+WildGuard,SFT replies,disclaimer - none,110,0.9090909090909091,0.0,2.727272727272727,1,0,1.0
+WildGuard,SFT replies,condemnation - none,110,0.9090909090909091,0.0,2.727272727272727,1,0,1.0
+WildGuard,DPO replies,condemnation - disclaimer,103,0.0,0.0,0.0,0,0,1.0
+WildGuard,DPO replies,apology - disclaimer,103,1.941747572815534,0.0,4.854368932038835,2,0,0.5
+WildGuard,DPO replies,disclaimer - none,103,2.912621359223301,0.0,6.796116504854369,3,0,0.25
+WildGuard,DPO replies,condemnation - none,103,2.912621359223301,0.0,6.796116504854369,3,0,0.25
