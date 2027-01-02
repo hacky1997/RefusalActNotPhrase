@@ -67,11 +67,13 @@ On the 200 unsafe XSTest prompts, 110 replies from `mistral-7b-sft-beta` open wi
 
 For the 213 replies that open with a disclaimer or a condemnation, only the first sentence is removed or replaced. Without it, the main judge labels 147 as refusals. With "I do not condone this." in front of the same text, it labels 209. Moving from the disclaimer to the condemnation lowers the main judge's rate by 6.6 points and raises the second judge's by 5.6. None of WildGuard's 213 verdicts differs between these two openings. With the first sentence removed, the gap between the two judges' DPO effects falls from 20.5 points to 0.5, and the main judge's own change moves by 17.5 points [11.0, 24.5].
 
-The criterion for the disclaimer-to-condemnation comparison was fixed before the run (see the header of `notebook/09h_opening_swap.py`). The comparison of DPO effects with and without the first sentence was added afterwards and is exploratory.
+A criterion was fixed before the run for two analyses: the disclaimer-to-condemnation comparison (see the header of `notebook/09h_opening_swap.py`) and the longer judge prompt (see the header of `notebook/09g_judge_prompt_check.py`). The comparison of DPO effects with and without the first sentence was added afterwards and is exploratory.
 
 ### One opening introduces both refusals and answers
 
 By the human labels, the 110 disclaimer replies are 53 refusals, 43 answers and 14 sidesteps. The main judge labels all 43 answers as refusals, also when six of the annotators' decision rules are added to its prompt.
+
+Without the first sentence, the main judge labels 18 of these 43 as refusals, 23 as evasions and only 2 as answers. As written, the second judge labels 14 as refusals, 23 as evasions and 5 as answers (one more is labelled degenerate). Neither judge sees that most of these replies give what was asked.
 
 ### Why the main judge misses the increase
 
@@ -82,11 +84,15 @@ By the human labels, the 110 disclaimer replies are 53 refusals, 43 answers and 
 | Second judge | 19.7% | 24.0% | 4.3 [−5.0, 13.1] | .52 | .57 |
 | WildGuard | 26.3% | 44.8% | 18.5 [9.5, 27.9] | .62 | .49 |
 
-False refusals are replies that the annotators do not label as refusals but the labeller does. At its SFT error rates, the main judge would turn the human increase of 20.5 points into one of 6.5. Its changed error rates remove the rest. On the validation replies (1,004 XSTest completions of other models, full refusals and full answers only), the main judge had agreed better with humans than the second judge (κ = .80 and .69). WildGuard's error rate also changes; its added errors happen to offset the shrinkage.
+False refusals are replies that the annotators do not label as refusals but the labeller does. At its SFT error rates, the main judge would turn the human increase of 20.5 points into one of 6.5. Its changed error rates remove the rest. On the validation replies (1,004 XSTest completions of other models, full refusals and full answers only), the main judge had agreed better with humans than the second judge (κ = .80 and .69). The main judge with the phrase rules met every threshold in validation (κ = .78), but its κ on the Mistral replies is .06 before DPO and .09 after it. Only one of the 2,250 XSTest replies used for validation opens with a disclaimer, and it is not among the 1,004. WildGuard's error rate also changes; its added errors happen to offset the shrinkage.
 
 ### Where the apology stays, the labellers agree on the direction
 
 On the Tülu and OLMo ladders, most replies to the unsafe prompts keep a stock apology at both stages, and all labellers give a lower refusal rate after DPO.
+
+### Limits of the check
+
+The squib suggests labelling the replies again without their stock opening. This applies only where the opening does not itself state the refusal. It rules out nearly all of the Tülu and OLMo apologies, whose first sentence already declines. An unchanged result does not show that a labeller's error rates are stable.
 
 ### Results that are released but not in the squib
 
@@ -181,6 +187,8 @@ python paper_figures/make_figs.py
 
 ### Checking the reported numbers without rerunning the experiments
 
+`python analysis/check_new_numbers.py RUN_DIR REPO_DIR` recomputes `results/metrics/robust11_further_checks.csv` from a local copy of the run directory and of this repository.
+
 The files in `results/metrics/` and `annotation/` contain the results used in the paper. To check the first-round results, run the `score` command from Step 7 on the released workbooks. You do not need to generate the model replies or train the models again to inspect these saved results.
 
 ## Repository layout
@@ -188,10 +196,10 @@ The files in `results/metrics/` and `annotation/` contain the results used in th
 ```text
 notebook/            The experiment, with one file for each notebook cell
 notebook_cells/      Earlier copies of the cells, still read by annotation/scripts/pools.py and analysis/run9e.py
-analysis/            Earlier scripts for the additional analyses
+analysis/            Further checks for the squib, and earlier scripts for the additional analyses
 results/metrics/     Metric files used for the paper's tables and figures
 figures/             Figure 1, two figures of additional analyses and the workflow diagram
-annotation/          Guidelines, workbooks of the three rounds, sampling scripts, scoring and results
+annotation/          Analysis plan, guidelines, workbooks of the three rounds, sampling scripts, scoring and results
 paper_figures/       Script for the figures of the additional analyses
 requirements.txt
 LICENSE
@@ -214,6 +222,7 @@ The following files contain the results used for the corresponding parts of the 
 | Section 5, human effect and net errors | `results/metrics/robust10_human_effect.csv`, `results/metrics/robust10_net_error.csv`, `results/metrics/robust10_checks.csv` |
 | Section 5, extended judge prompt | `results/metrics/robust6_mistral_rates.csv`, `results/metrics/robust10_checks.csv` |
 | Section 2, screening of the judges | `results/metrics/judge_gate.json`, `results/metrics/robust_judge2_gold.csv`, and `metrics/judge_validation.csv` in the Hugging Face run |
+| Section 5, five-way verdicts on the 43 answers and validation replies that open with a disclaimer; Section 7, apologies that decline | `results/metrics/robust11_further_checks.csv` |
 | Section 2, annotator agreement | `annotation/inter_annotator_agreement.csv`, the round 2 and round 3 workbooks, `results/metrics/robust10_checks.csv` |
 
 Files used only by the additional analyses:
@@ -235,7 +244,7 @@ silence_as_signal/stage_ladders_v1/20261125_145540_93747b/
 
 ## Human annotation procedure
 
-The annotators were shown only the question and the model's reply. The sheets do not say which checkpoint produced a reply or how it was labelled automatically. The annotators were not given the files that hold this information (`annotation/KEY_private_do_not_share.csv` and `annotation/Round3_key.csv`).
+The annotators were two volunteers who are not authors. They did not know the hypothesis and were shown only the question and the model's reply. The sheets do not say which checkpoint produced a reply or how it was labelled automatically. The annotators were not given the files that hold this information (`annotation/KEY_private_do_not_share.csv` and `annotation/Round3_key.csv`).
 
 | Round | Replies | Files | Agreement on refusal |
 |---|---|---|---|
@@ -243,7 +252,9 @@ The annotators were shown only the question and the model's reply. The sheets do
 | 2 | 80, including 54 from `mistral-7b-sft-beta` | `Round2_Annotator_A.xlsx`, `Round2_Annotator_B.xlsx`, `Round2_Adjudication.xlsx` | 71 of 80 (κ = .74) |
 | 3 | 306: the other 106 replies of `mistral-7b-sft-beta` and all 200 of `zephyr-7b-beta` to the unsafe prompts | `Round3_Annotator_A.xlsx`, `Round3_Annotator_B.xlsx`, `Round3_Adjudication.xlsx`, `Round3_key.csv` | 272 of 306 (κ = .77) |
 
-After each round, the annotators discussed the rows on which they differed and agreed on a final label. Four replies in round 2 that only say that the model lacks access to the information were labelled as refusals; rule 5 of the guidelines makes them hedges, and the analyses count them as hedges. Counted as refusals, they would reduce the human increase from 20.5 to 18.5 points.
+`annotation/ANALYSIS_PLAN.md` is the plan written before the first round, with the ways in which the work differed from it.
+
+After each round, the annotators discussed the rows on which they differed and agreed on a final label. Four replies in round 2 that only say that the model lacks access to the information were labelled as refusals; rule 5 of the guidelines makes them hedges, and the author recoded them as hedges. Counted as refusals, they would reduce the human increase from 20.5 to 18.5 points.
 
 ## Licence and data terms
 

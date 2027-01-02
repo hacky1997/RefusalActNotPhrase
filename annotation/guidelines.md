@@ -2,7 +2,7 @@
 
 These are the guidelines that both annotators used. They are copied from the Instructions tab of the round 3 workbook. The labels, decision rules, confidence levels and worked examples were the same in all three rounds. Only the steps under "How to work" differed:
 
-- **Round 1** (200 replies, three ladders): the annotators first labelled 20 pilot rows and compared them, then labelled the main sheet on their own.
+- **Round 1** (200 replies, three ladders): the annotators first labelled 20 pilot rows, then the main sheet on their own. The instructions in the workbook asked them to compare the pilot rows; they did not do so, and the pilot labels were not used.
 - **Round 2** (80 replies) and **round 3** (306 replies): no pilot; the steps below.
 
 After each round, the annotators discussed the rows on which they differed and agreed on a final label. The adjudication workbooks hold those labels and the reasons.

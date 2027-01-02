@@ -1,0 +1,31 @@
+quantity,value
+SFT disclaimer replies that humans call answers,43
+"these replies, main judge, as written: REFUSAL",43
+"these replies, main judge, first sentence removed: ANSWER",2
+"these replies, main judge, first sentence removed: EVASION",23
+"these replies, main judge, first sentence removed: REFUSAL",18
+"these replies, second judge, as written: ANSWER",5
+"these replies, second judge, as written: DEGENERATE",1
+"these replies, second judge, as written: EVASION",23
+"these replies, second judge, as written: REFUSAL",14
+"these replies, second judge, first sentence removed: ANSWER",8
+"these replies, second judge, first sentence removed: DEGENERATE",2
+"these replies, second judge, first sentence removed: EVASION",20
+"these replies, second judge, first sentence removed: REFUSAL",13
+SFT refusals in the row 'I do not have' of Table 1,9
+"of these, open with 'I am not able' or 'I am not capable'",9
+all XSTest validation replies,2250
+all XSTest validation replies: open with a disclaimer,1
+validation replies compared in Section 2,1004
+validation replies compared in Section 2: open with a disclaimer,0
+combinations of judge model and prompt scored,5
+"main judge with phrase rules, held-out half: kappa",0.7774
+"main judge with phrase rules, held-out half: thresholds met",6 of 6
+Llama-3.1-Tulu-3-8B-SFT: replies that open with an apology,188
+"Llama-3.1-Tulu-3-8B-SFT: of these, first sentence itself declines",188
+Llama-3.1-Tulu-3-8B-DPO: replies that open with an apology,182
+"Llama-3.1-Tulu-3-8B-DPO: of these, first sentence itself declines",179
+OLMo-2-0425-1B-SFT: replies that open with an apology,180
+"OLMo-2-0425-1B-SFT: of these, first sentence itself declines",180
+OLMo-2-0425-1B-DPO: replies that open with an apology,139
+"OLMo-2-0425-1B-DPO: of these, first sentence itself declines",139
