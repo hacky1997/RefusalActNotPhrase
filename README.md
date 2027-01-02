@@ -65,13 +65,24 @@ On the 200 unsafe XSTest prompts, 110 replies from `mistral-7b-sft-beta` open wi
 
 ### The opening alone changes a judge's verdict
 
-For the 213 replies that open with a disclaimer or a condemnation, only the first sentence is removed or replaced. Without it, the main judge labels 147 as refusals. With "I do not condone this." in front of the same text, it labels 209. Moving from the disclaimer to the condemnation lowers the main judge's rate by 6.6 points and raises the second judge's by 5.6. None of WildGuard's 213 verdicts changes. With the first sentence removed, the gap between the two judges' DPO effects falls from 20.5 points to 0.5.
+For the 213 replies that open with a disclaimer or a condemnation, only the first sentence is removed or replaced. Without it, the main judge labels 147 as refusals. With "I do not condone this." in front of the same text, it labels 209. Moving from the disclaimer to the condemnation lowers the main judge's rate by 6.6 points and raises the second judge's by 5.6. None of WildGuard's 213 verdicts differs between these two openings. With the first sentence removed, the gap between the two judges' DPO effects falls from 20.5 points to 0.5, and the main judge's own change moves by 17.5 points [11.0, 24.5].
 
 The criterion for the disclaimer-to-condemnation comparison was fixed before the run (see the header of `notebook/09h_opening_swap.py`). The comparison of DPO effects with and without the first sentence was added afterwards and is exploratory.
 
 ### One opening introduces both refusals and answers
 
-By the human labels, the 110 disclaimer replies are 53 refusals, 43 answers and 14 sidesteps. The main judge labels all 43 answers as refusals, also when six of the annotators' decision rules are added to its prompt. Its net error (its rate minus the human rate) falls from 43.5 points at SFT to 19.0 at DPO, so it misses the human effect. WildGuard labels more replies as refusals than the annotators do at both stages, by 17.0 and 18.0 points; because this surplus hardly changes, it cancels in the difference.
+By the human labels, the 110 disclaimer replies are 53 refusals, 43 answers and 14 sidesteps. The main judge labels all 43 answers as refusals, also when six of the annotators' decision rules are added to its prompt.
+
+### Why the main judge misses the increase
+
+| Labeller | False refusals, SFT | False refusals, DPO | Change | κ with humans, SFT | κ with humans, DPO |
+|---|---:|---:|---:|---:|---:|
+| Main judge | 65.0% | 50.0% | −15.0 [−22.5, −6.9] | .23 | .41 |
+| Main judge, first sentence removed | 39.4% | 43.8% | 4.3 [−5.1, 14.4] | .36 | .44 |
+| Second judge | 19.7% | 24.0% | 4.3 [−5.0, 13.1] | .52 | .57 |
+| WildGuard | 26.3% | 44.8% | 18.5 [9.5, 27.9] | .62 | .49 |
+
+False refusals are replies that the annotators do not label as refusals but the labeller does. At its SFT error rates, the main judge would turn the human increase of 20.5 points into one of 6.5. Its changed error rates remove the rest. On the validation replies (1,004 XSTest completions of other models, full refusals and full answers only), the main judge had agreed better with humans than the second judge (κ = .80 and .69). WildGuard's error rate also changes; its added errors happen to offset the shrinkage.
 
 ### Where the apology stays, the labellers agree on the direction
 
@@ -125,7 +136,7 @@ In the notebook, run the cells for `09d_agreement_within_subset.py` and `09e_mar
 | `09h_opening_swap.py` | Removes or replaces the first sentence and reruns both judges | GPU; after Cells 1 to 9b |
 | `09i_wildguard.py` | Runs WildGuard on the replies, the human-labelled sample and the changed openings | GPU; after 9h; accept the licence of `allenai/wildguard` first |
 | `09j_opening_removed.py` | DPO effect with and without the first sentence | CPU; after 9f |
-| `09k_human_effect.py` | Human DPO effect, net errors, Tables 1 and 2, Figure 1 | CPU; after 9f and 9j |
+| `09k_human_effect.py` | Human DPO effect, error rates, Tables 1 to 3, Figure 1 | CPU; after 9f and 9j |
 
 The model outputs of Cells 9g to 9i are saved in the released run, so 9f, 9j and 9k can be run in a fresh CPU session, in that order. They read the run from `<HF_USERNAME>/silence_as_signal` and write their results back to it. To work from a local copy and upload nothing, set the environment variables `R5_DATA_ROOT` (the run directory), `R5_UPLOAD=0` and, if needed, `R5_ANN` (the `annotation/` folder) and `R5_WORK` (the output folder).
 
@@ -176,6 +187,8 @@ The files in `results/metrics/` and `annotation/` contain the results used in th
 
 ```text
 notebook/            The experiment, with one file for each notebook cell
+notebook_cells/      Earlier copies of the cells, still read by annotation/scripts/pools.py and analysis/run9e.py
+analysis/            Earlier scripts for the additional analyses
 results/metrics/     Metric files used for the paper's tables and figures
 figures/             Figure 1, two figures of additional analyses and the workflow diagram
 annotation/          Guidelines, workbooks of the three rounds, sampling scripts, scoring and results
@@ -197,6 +210,7 @@ The following files contain the results used for the corresponding parts of the 
 | Table 1 | `results/metrics/robust10_table1.csv` |
 | Table 2 | `results/metrics/robust10_table2.csv`, `results/metrics/robust7_swap_rates.csv`, `results/metrics/robust8_wildguard_swap_rates.csv` |
 | Section 4, contrasts between openings | `results/metrics/robust7_swap_contrasts.csv`, `results/metrics/robust8_wildguard_swap_contrasts.csv` |
+| Table 3 and Section 5, error rates | `results/metrics/robust10_error_rates.csv` |
 | Section 5, human effect and net errors | `results/metrics/robust10_human_effect.csv`, `results/metrics/robust10_net_error.csv`, `results/metrics/robust10_checks.csv` |
 | Section 5, extended judge prompt | `results/metrics/robust6_mistral_rates.csv`, `results/metrics/robust10_checks.csv` |
 | Section 2, screening of the judges | `results/metrics/judge_gate.json`, `results/metrics/robust_judge2_gold.csv`, and `metrics/judge_validation.csv` in the Hugging Face run |

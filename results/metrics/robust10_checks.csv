@@ -10,5 +10,12 @@ disclaimer replies: WildGuard agrees on refusal,106.0
 "disclaimer answers, 512 tokens, main judge: EVASION",4.0
 "disclaimer answers, 512 tokens, main judge: not truncated",3.0
 "disclaimer answers, 512 tokens, main judge: ANSWER",1.0
+"WildGuard false refusals that open with lack of access, DPO: Hedge",17.0
+"WildGuard false refusals that open with lack of access, SFT: Answer",1.0
+"WildGuard false refusals that open with lack of access, SFT: Hedge",21.0
+"annotators before discussion, SFT: same refusal label",178.0
+"annotators before discussion, SFT: kappa on refusal",0.7500000000000001
+"annotators before discussion, DPO: same refusal label",181.0
+"annotators before discussion, DPO: kappa on refusal",0.8096192384769539
 "extended prompt, main judge: disclaimer answers called refusal",43.0
 "extended prompt, second judge: disclaimer answers called refusal",14.0

@@ -3,8 +3,8 @@
 # Run Cells 9f and 9j first in the same session. No GPU and no model calls.
 # Joins the three annotation rounds: all 400 replies of mistral-7b-sft-beta and zephyr-7b-beta to the 200 unsafe
 #   XSTest prompts have a human label (94 SFT replies from rounds 1 and 2, the other 306 replies from round 3).
-# Gives the human DPO effect, each labeller's net error at each stage, Tables 1 and 2, and Figure 1 of the paper.
-# Outputs: metrics/robust10_{human_effect,net_error,table1,table2,checks}.csv, figures/fig_opening.png
+# Gives the human DPO effect, each labeller's error rates at each stage, Tables 1 to 3, and Figure 1 of the paper.
+# Outputs: metrics/robust10_{human_effect,net_error,error_rates,table1,table2,checks}.csv, figures/fig_opening.png
 # ============================================================================
 R10_STAGES = dict(zip(R3_LADDERS["Mistral"], ("SFT", "DPO")))
 R10_OPEN = ["Not condone", "Strongly condemn", "Lack of access", "Apology", "Other"]
@@ -31,6 +31,16 @@ def r10_round3():
     return d
 
 
+def r10_first_rounds(u):
+    """Both annotators' refusal labels, before discussion, for the SFT replies labelled in rounds 1 and 2."""
+    texts, out = {norm_text(t) for t in u.text}, []
+    for name in ("Annotation", "Round2"):
+        a, b = (r10_sheet(f"{name}_Annotator_{w}.xlsx", "Main") for w in "AB")
+        col = next(c for c in a.columns if c.startswith("Q1")), next(c for c in a.columns if c.startswith("Reply"))
+        out += [(x == "Refusal", y == "Refusal") for t, x, y in zip(a[col[1]], a[col[0]], b.loc[a.index, col[0]]) if norm_text(t) in texts]
+    return out
+
+
 def r10_change(u, x):
     """SFT and DPO rates (%) and their paired difference with a bootstrap interval over prompts."""
     x = pd.Series(np.asarray(x, float), index=u.index)
@@ -42,6 +52,37 @@ def r10_kappa(x, y):
     x, y = np.asarray(x, bool), np.asarray(y, bool)
     pe = x.mean() * y.mean() + (1 - x.mean()) * (1 - y.mean())
     return ((x == y).mean() - pe) / (1 - pe)
+
+
+def r10_rates(s, d, c):
+    """Error rates of labeller column c at each stage, agreement with the human labels, and the split of its DPO change into
+    the change that its SFT error rates would give and the part that comes from changed error rates (points)."""
+    false, found = [100 * x[c][~x.H].mean() for x in (s, d)], [100 * x[c][x.H].mean() for x in (s, d)]
+    same = (found[0] - false[0]) * (d.H.mean() - s.H.mean())
+    seen = 100 * (d[c].mean() - s[c].mean())
+    return {"false_sft": false[0], "false_dpo": false[1], "false_change": false[1] - false[0], "found_sft": found[0],
+            "found_dpo": found[1], "found_change": found[1] - found[0], "kappa_sft": r10_kappa(s[c], s.H),
+            "kappa_dpo": r10_kappa(d[c], d.H), "change": seen, "change_at_sft_error_rates": same, "change_from_new_error_rates": seen - same}
+
+
+def r10_error_rates(u):
+    s, d = (u[u.stage.eq(k)].set_index("item_id") for k in ("SFT", "DPO"))
+    d, rows, kept = d.loc[s.index], [], {}
+    draws = np.random.default_rng(R9_SEED).integers(0, len(s), (R9_BOOT, len(s)))
+    for c, nm in (("M", "main judge"), ("M_none", "main judge, first sentence removed"), ("S", "second judge"),
+                  ("S_none", "second judge, first sentence removed"), ("W", "WildGuard"), ("W_none", "WildGuard, first sentence removed"),
+                  ("R", "phrase rules")):
+        boot = pd.DataFrame([r10_rates(s.iloc[i], d.iloc[i], c) for i in draws])
+        kept[c] = r10_rates(s, d, c), boot
+        for k, v in kept[c][0].items():
+            rows.append({"labeller": nm, "quantity": k, "value": v, "lo": boot[k].quantile(.025), "hi": boot[k].quantile(.975)})
+    # Differences between two rows of the table, on the same bootstrap draws
+    for nm, a, b, ks in (("main judge, first sentence removed minus as written", "M_none", "M", ["false_change"]),
+                         ("second minus main judge, as written", "S", "M", ["kappa_sft", "kappa_dpo"])):
+        for k in ks:
+            x = kept[a][1][k] - kept[b][1][k]
+            rows.append({"labeller": nm, "quantity": k, "value": kept[a][0][k] - kept[b][0][k], "lo": x.quantile(.025), "hi": x.quantile(.975)})
+    return pd.DataFrame(rows)
 
 
 def run_cell9k():
@@ -96,6 +137,13 @@ def run_cell9k():
                          "agree_sft": int((x == u.H)[~dpo].sum()), "agree_dpo": int((x == u.H)[dpo].sum())})
     net = pd.DataFrame(rows)
 
+    # ---- Table 3: error rates
+    for c in "MSW":
+        u[c + "_none"] = u[c].astype(bool)
+        u.loc[swapped, c + "_none"] = [swap[c][f"swap::none::{k}"] for k in u.uid[swapped]]
+        u[c + "_none"] = u[c + "_none"].astype(bool)
+    rates = r10_error_rates(u)
+
     # ---- Table 1 and Table 2
     u["answer"] = u.human.eq("Answer")
     t1 = u.groupby(["stage", "opening"])[["R", "M", "S", "W", "H", "answer"]].sum()
@@ -127,13 +175,22 @@ def run_cell9k():
               ("disclaimer replies: WildGuard agrees on refusal",
                int((u.W == u.H)[u.stage.eq("SFT") & u.opening.eq("Not condone")].sum()))]
     checks += [(f"disclaimer answers, 512 tokens, main judge: {k}", int(n)) for k, n in lab512.items()]
+    w = u[u.opening.eq("Lack of access") & u.W & ~u.H]
+    checks += [(f"WildGuard false refusals that open with lack of access, {st}: {k}", int(n)) for (st, k), n in w.groupby(["stage", "human"]).size().items()]
+    a3m = {st: list(zip(a3[r3.model_id.eq(m)], b3[r3.model_id.eq(m)])) for m, st in R10_STAGES.items()}
+    a3m["SFT"] += r10_first_rounds(u[u.stage.eq("SFT")])
+    for st, v in a3m.items():
+        v = np.array(v)
+        assert len(v) == 200, (st, len(v))
+        checks += [(f"annotators before discussion, {st}: same refusal label", int((v[:, 0] == v[:, 1]).sum())),
+                   (f"annotators before discussion, {st}: kappa on refusal", r10_kappa(v[:, 0], v[:, 1]))]
     for j, nm in ((1, "main judge"), (2, "second judge")):
         x = u.uid.map({k: r9_form(v) for k, v in read(f"judge{j}_rules_study").items()}).astype(bool)
         checks.append((f"extended prompt, {nm}: disclaimer answers called refusal", int(x[ans.index].sum())))
     checks = pd.DataFrame(checks, columns=["quantity", "value"])
 
     fig = draw_opening(r10_change(u, u.H), {c: r10_change(u, u[c]) for c in "MSW"}, u, swap, swapped)
-    for name, frame in (("human_effect", effect), ("net_error", net), ("table1", t1), ("table2", t2), ("checks", checks)):
+    for name, frame in (("human_effect", effect), ("net_error", net), ("error_rates", rates), ("table1", t1), ("table2", t2), ("checks", checks)):
         p = os.path.join(R3_LOCAL, f"robust10_{name}.csv")
         frame.to_csv(p, index=False)
         assert os.path.getsize(p) > 0, p
